@@ -13,8 +13,8 @@ if ! identity="$(gh api --hostname github.com repos/YiboFang/enterprise-dev-skil
   echo 'Local commit saved. Unable to verify GitHub access. Reconnect and rerun sh tools/post-commit.' >&2
   exit 1
 fi
-[ "$identity" = '1497547434/61549820/private/true' ] || {
-  echo 'Auto-push stopped. Verify the private repository and write access.' >&2
+[ "$identity" = '1497547434/61549820/public/true' ] || {
+  echo 'Auto-push stopped. Verify the public repository and write access.' >&2
   exit 1
 }
 # Use the explicit URL and refspec. Ignore push.followTags and never force-push.

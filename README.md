@@ -6,7 +6,7 @@
 
 ## 选一个安装包
 
-受邀成员登录 GitHub，打开上方的最新版本，在 Assets 下载一个 ZIP 和 `SHA256SUMS`。在 macOS 运行 `shasum -a 256 文件名.zip`，Linux 使用 `sha256sum 文件名.zip`，核对对应行的摘要后解压。进入解压出的目录运行下表命令。
+无需登录 GitHub。点击下表中的 ZIP 和[校验清单](https://github.com/YiboFang/enterprise-dev-skills/releases/latest/download/SHA256SUMS)即可下载。macOS 使用 `shasum -a 256 文件名.zip`，Linux 使用 `sha256sum 文件名.zip`。核对清单中对应的摘要后解压，进入解压出的目录运行下表命令。
 
 | 需要的能力 | 下载文件 | 安装命令 |
 | --- | --- | --- |
@@ -35,4 +35,4 @@
 
 在 [skills](skills/) 下分别维护两套源码。[发布清单](suite.json)记录套件版本和文件摘要。前端保留自己的版本号。日常提交更新源码，正式版本通过标签发布三份安装包和校验文件。[维护测试](maintenance/test/)和[构建工具](tools/)留在仓库内。
 
-本仓库为私有。仅向有权限的成员分享。使用范围和第三方署名见[前端权利声明](skills/enterprise-antd-ui/LICENSE)和[第三方资料说明](THIRD_PARTY.md)。
+仓库、提交历史和发行包均公开。可直接分享[最新版本链接](https://github.com/YiboFang/enterprise-dev-skills/releases/latest)。前端 1.1.0 保留了公开前的原始发布记录。使用范围和第三方署名见[前端权利声明](skills/enterprise-antd-ui/LICENSE)和[第三方资料说明](THIRD_PARTY.md)。

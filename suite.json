@@ -2,7 +2,7 @@
   "name": "enterprise-dev-skills",
   "version": "1.2.0",
   "released": "2026-12-15",
-  "private": true,
+  "private": false,
   "repository": "https://github.com/YiboFang/enterprise-dev-skills",
   "ui_version": "1.1.0",
   "files": {

@@ -39,7 +39,7 @@ jobs:
 
   publish:
     name: Publish the suite and both individual installers
-    if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/v') && github.repository == 'YiboFang/enterprise-dev-skills' && github.repository_id == '1497547434' && github.event.repository.private
+    if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/v') && github.repository == 'YiboFang/enterprise-dev-skills' && github.repository_id == '1497547434' && github.event.repository.visibility == 'public'
     needs: checks
     runs-on: ubuntu-latest
     timeout-minutes: 5

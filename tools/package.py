@@ -88,8 +88,9 @@ def prepare_ui(meta, files, version):
     manifest = ROOT / 'maintenance/package.json'
     write(manifest, manifest.read_text(encoding='utf-8').replace('"version":"' + old + '"',
           '"version":"' + version + '"', 1).encode())
-    meta.update(version=version, released=today, repository='https://github.com/YiboFang/enterprise-dev-skills',
-                source='Private GitHub repository, source included')
+    meta.update(version=version, released=today, private=False,
+                repository='https://github.com/YiboFang/enterprise-dev-skills',
+                source='Public GitHub repository, source included')
 
 
 def as_json(data):
@@ -142,8 +143,10 @@ def main():
             'Use prepare --version X.Y.Z [--ui-version X.Y.Z]')
     suite = json.loads(SUITE_META.read_bytes())
     meta = json.loads(META.read_bytes())
-    for manifest, name in ((suite, SUITE), (meta, NAME)):
-        require(manifest['name'] == name and manifest['private'] is True
+    # Keep the original frontend 1.1.0 archive reproducible after the repository became public.
+    legacy_ui = meta['version'] == '1.1.0' and meta.get('repository') is None
+    for manifest, name, private in ((suite, SUITE, False), (meta, NAME, legacy_ui)):
+        require(manifest['name'] == name and manifest['private'] is private
                 and re.fullmatch(SEMVER, manifest['version']), 'Invalid release header')
     if args.version:
         validate_version(suite['version'], args.version)

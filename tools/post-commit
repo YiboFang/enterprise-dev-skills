@@ -1,0 +1,24 @@
+#!/bin/sh
+# enterprise-antd-ui: sync main
+set -eu
+[ "$(git config --local --bool --get enterpriseui.sync || echo false)" = true ] || exit 0
+[ "$(git symbolic-ref --quiet --short HEAD || true)" = main ] || exit 0
+[ "$(git remote get-url --push --all origin)" = "https://github.com/YiboFang/enterprise-antd-ui.git" ] || {
+  echo 'Auto-push skipped. Check the origin URL.' >&2
+  exit 1
+}
+PATH="$(git config --local --get enterpriseui.ghdir):$PATH"
+export PATH
+if ! identity="$(gh api --hostname github.com repos/YiboFang/enterprise-antd-ui --jq '[.id,.owner.id,.visibility,.permissions.push] | map(tostring) | join("/")')"; then
+  echo 'Local commit saved. Unable to verify GitHub access. Reconnect and rerun sh tools/post-commit.' >&2
+  exit 1
+fi
+[ "$identity" = '1497547434/61549820/private/true' ] || {
+  echo 'Auto-push stopped. Verify the private repository and write access.' >&2
+  exit 1
+}
+# Use the explicit URL and refspec. Ignore push.followTags and never force-push.
+if ! git -c push.followTags=false -c remote.origin.mirror=false push --no-follow-tags --set-upstream origin refs/heads/main:refs/heads/main; then
+  echo 'Commit saved locally. Resolve network or history differences and rerun sh tools/post-commit.' >&2
+  exit 1
+fi

@@ -1,0 +1,27 @@
+# Generated outputs, local data and credentials
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.zip
+*.html
+*.htm
+*.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.mobileprovision
+.npmrc
+node_modules/
+__pycache__/
+.venv/
+.vscode/
+.idea/
+dist/
+scratch/
+maintenance/recorded/
+maintenance/tmp*/
+playwright-report/
+test-results/

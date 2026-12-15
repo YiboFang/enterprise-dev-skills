@@ -1,0 +1,67 @@
+/* Ant Design, standalone HTML only. Layout / Grid / Card / Table. */
+.biz { --ui-top:/*top*/64px; --ui-sub:/*sub*/48px; --ui-rail:/*rail*/200px; --ui-gutter:var(--ui-lg) }
+.biz .ui-display { --ui-top:/*displayTop*/80px; --ui-sub:/*displaySub*/56px }
+.biz h1 { line-height:var(--ui-title-line) }
+.biz h2 { font-size:var(--ui-subtitle); line-height:var(--ui-subtitle-line) }
+.biz h3,.biz .panel-title { font-size:var(--ui-section); line-height:var(--ui-section-line); font-weight:var(--ui-strong) }
+.biz small { font-size:var(--ui-small); line-height:var(--ui-small-line) }
+.biz .btn { padding:var(--ui-button-padding) }
+.biz .field { min-width:0; padding:var(--ui-field-padding) }
+.biz select.field { padding:var(--ui-select-padding) }
+.biz .btn:not(.primary):hover:enabled,.biz a:hover { color:var(--ui-default-hover) }
+.biz .btn:not(.primary):hover:enabled,.biz .field:hover:enabled { border-color:var(--ui-default-hover) }
+.biz .btn:not(.primary):active:enabled,.biz a:active { color:var(--ui-action-active) }
+.biz .btn:not(.primary):active:enabled { border-color:var(--ui-action-active) }
+.biz .btn.primary:hover:enabled { background:var(--ui-action-hover); border-color:var(--ui-action-hover) }
+.biz .btn.primary:active:enabled { background:var(--ui-action-active); border-color:var(--ui-action-active) }
+.biz .field:focus { border-color:var(--ui-primary) }
+.biz .state::before { width:var(--ui-dot); height:var(--ui-dot) }
+.biz .ui-header,.biz .ui-subnav,.biz .ui-toolbar { display:flex; flex-wrap:wrap; align-items:center; gap:var(--ui-sm) var(--ui-lg); min-width:0 }
+.biz .ui-header,.biz .ui-subnav { min-height:var(--ui-top); padding-inline:var(--ui-xl); background:var(--ui-surface); border-bottom:1px solid var(--ui-divider) }
+.biz .ui-subnav { min-height:var(--ui-sub) }
+.biz .ui-layout { display:flex; align-items:stretch; min-width:0 }
+.biz .ui-sider { flex:0 0 var(--ui-rail); min-width:0; background:var(--ui-surface); border-inline-end:1px solid var(--ui-divider) }
+.biz .ui-main { flex:1 1 0%; min-width:0; padding:var(--ui-xl) }
+.biz .ui-stack { display:grid; grid-template-columns:minmax(0,1fr); gap:var(--ui-xl); align-content:start }
+.biz .ui-menu [aria-current=page] { background:var(--ui-primary-bg); color:var(--ui-menu-selected); border-radius:var(--ui-radius-lg) }
+.biz .ui-tabs { display:flex; gap:var(--ui-xxl); overflow:auto; border-bottom:1px solid var(--ui-divider) }
+.biz .ui-tabs [role=tab] { flex:none; padding:var(--ui-md) 0; background:none; border:0; border-bottom:2px solid transparent; color:var(--ui-muted) }
+.biz .ui-tabs [role=tab][aria-selected=true] { color:var(--ui-tab-active); border-bottom-color:currentColor }
+.biz .ui-tabs [role=tab]:focus-visible { outline-offset:-2px }
+/* Row has half-gutter negative margins. Only Col wrappers get half-gutter padding. */
+.biz .ui-row { display:flex; flex-wrap:wrap; row-gap:var(--ui-gutter); margin-inline:calc(var(--ui-gutter) / -2) }
+.biz .ui-row > .ui-col {
+  --xs:initial; --sm:initial; --md:initial; --lg:initial; --xl:initial; --xxl:initial; --xxxl:initial;
+  --span:var(--xs,24);
+  min-width:0; padding-inline:calc(var(--ui-gutter) / 2); flex:0 0 calc(100% * var(--span) / 24);
+}
+@media (min-width:/*sm*/576px) { .biz .ui-row > .ui-col { --span:var(--sm,var(--xs,24)) } }
+@media (min-width:/*md*/768px) { .biz .ui-row > .ui-col { --span:var(--md,var(--sm,var(--xs,24))) } }
+@media (min-width:/*lg*/992px) { .biz .ui-row > .ui-col { --span:var(--lg,var(--md,var(--sm,var(--xs,24)))) } }
+@media (min-width:/*xl*/1200px) { .biz .ui-row > .ui-col { --span:var(--xl,var(--lg,var(--md,var(--sm,var(--xs,24))))) } }
+@media (min-width:/*xxl*/1600px) { .biz .ui-row > .ui-col { --span:var(--xxl,var(--xl,var(--lg,var(--md,var(--sm,var(--xs,24)))))) } }
+@media (min-width:/*xxxl*/1920px) { .biz .ui-row > .ui-col { --span:var(--xxxl,var(--xxl,var(--xl,var(--lg,var(--md,var(--sm,var(--xs,24))))))) } }
+@media screen {
+  .biz .panel { padding:var(--ui-card-padding) }
+  .biz .data :is(td,th) { padding:var(--ui-cell-padding) }
+  .biz .data[data-size=middle] :is(td,th) { padding:var(--ui-md) var(--ui-sm) }
+  .biz .data[data-size=small] :is(td,th) { padding:var(--ui-sm) }
+}
+@media screen and (width < /*lg*/992px) {
+  .biz .ui-layout { flex-direction:column }
+  .biz .ui-sider,.biz .ui-main { flex:0 1 auto }
+  .biz .ui-sider { border-inline-end:none; border-bottom:1px solid var(--ui-divider) }
+}
+@media screen and (width < /*sm*/576px) {
+  .biz { --ui-title:var(--ui-subtitle); --ui-title-line:var(--ui-subtitle-line) }
+  .biz h2 { font-size:var(--ui-section); line-height:var(--ui-section-line) }
+  .biz :is(input,select,textarea).field { font-size:var(--ui-section) }
+  .biz :is(.field,.btn) { min-height:calc(var(--ui-height) + var(--ui-sm)) }
+  .biz .ui-header,.biz .ui-subnav,.biz .ui-main { padding-inline:var(--ui-lg) }
+  .biz .panel { padding:var(--ui-lg) }
+  .biz .ui-stack { gap:var(--ui-lg) }
+}
+@media print {
+  .biz .ui-header,.biz .ui-subnav,.biz .ui-sider { display:none }
+  .biz .ui-layout,.biz .ui-main { display:block; padding:0 }
+}

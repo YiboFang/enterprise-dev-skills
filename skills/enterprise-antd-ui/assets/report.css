@@ -1,0 +1,14 @@
+/* Optional patterns for standalone reports. Scope to explicit classes, inherit the chosen tokens. */
+.biz .report-page { min-width:0; display:grid; gap:var(--ui-lg); padding:clamp(var(--ui-lg),2vw,var(--ui-xxl)) }
+.biz .report-page > * { min-width:0 }
+.biz .report-sheet { min-width:0; max-width:100%; max-height:70vh; overflow:auto; isolation:isolate }
+.biz .report-sheet table.data { background:var(--ui-surface) }
+.biz .report-sheet .data :is(th,td) { white-space:normal; overflow-wrap:anywhere; vertical-align:top }
+.biz .report-sheet .data thead th { position:sticky; inset-block-start:0; z-index:2 }
+.biz .report-sheet .data tbody th[scope="row"] { background:var(--ui-surface); font-weight:var(--ui-strong) }
+.biz .report-sheet.pin-first .data tr > th:first-child { position:sticky; inset-inline-start:0; z-index:1; width:clamp(6rem,22vw,12rem) }
+.biz .report-sheet.pin-first .data thead tr > th:first-child { z-index:3 }
+@media print {
+  .biz .report-sheet { overflow:visible; max-height:none }
+  .biz .report-sheet .data tr > th { position:static!important }
+}

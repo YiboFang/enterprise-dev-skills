@@ -1,0 +1,7 @@
+{
+  "component": "Grid",
+  "demo": "basic",
+  "title": "Basic Grid",
+  "description": "From the stack to the horizontal arrangement.",
+  "code": "import React from 'react';\nimport { Col, Row } from 'antd';\n\nconst App: React.FC = () => (\n  <>\n    <Row>\n      <Col span={24}>col</Col>\n    </Row>\n    <Row>\n      <Col span={12}>col-12</Col>\n      <Col span={12}>col-12</Col>\n    </Row>\n    <Row>\n      <Col span={8}>col-8</Col>\n      <Col span={8}>col-8</Col>\n      <Col span={8}>col-8</Col>\n    </Row>\n    <Row>\n      <Col span={6}>col-6</Col>\n      <Col span={6}>col-6</Col>\n      <Col span={6}>col-6</Col>\n      <Col span={6}>col-6</Col>\n    </Row>\n  </>\n);\n\nexport default App;\n"
+}

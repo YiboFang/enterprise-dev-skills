@@ -1,0 +1,11 @@
+{
+  "name":"enterprise-antd-ui-maintenance",
+  "private":true,
+  "version":"1.1.0",
+  "type":"module",
+  "engines":{"node":"^20.18.0 || ^22.12.0 || ^24.0.0"},
+  "scripts":{
+    "test":"node --test test/upstream.test.mjs test/runtime.test.mjs",
+    "record":"node record.mjs --record"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "name": "Layout",
+  "nameZh": "布局",
+  "description": "协助进行页面级整体布局。",
+  "props": [
+    {
+      "name": "hasSider",
+      "type": "boolean",
+      "default": "-",
+      "since": ""
+    }
+  ],
+  "subComponentProps": {
+    "Layout.Sider": [
+      {
+        "name": "breakpoint",
+        "type": "`xs` | `sm` | `md` | `lg` | `xl` | `xxl` | `xxxl`",
+        "default": "-",
+        "since": "xxxl: 6.3.0"
+      },
+      {
+        "name": "classNames",
+        "type": "Record<[SemanticDOM](#semantic-dom), string> | (info: { props })=> Record<[SemanticDOM](#semantic-dom), string>",
+        "default": "-",
+        "since": ""
+      },
+      {
+        "name": "collapsed",
+        "type": "boolean",
+        "default": "-",
+        "since": ""
+      },
+      {
+        "name": "collapsedWidth",
+        "type": "number | string",
+        "default": "80",
+        "since": ""
+      },
+      {
+        "name": "collapsible",
+        "type": "boolean",
+        "default": "false",
+        "since": ""
+      },
+      {
+        "name": "defaultCollapsed",
+        "type": "boolean",
+        "default": "false",
+        "since": ""
+      },
+      {
+        "name": "reverseArrow",
+        "type": "boolean",
+        "default": "false",
+        "since": ""
+      },
+      {
+        "name": "styles",
+        "type": "Record<[SemanticDOM](#semantic-dom), CSSProperties> | (info: { props })=> Record<[SemanticDOM](#semantic-dom), CSSProperties>",
+        "default": "-",
+        "since": ""
+      },
+      {
+        "name": "theme",
+        "type": "`light` | `dark`",
+        "default": "`dark`",
+        "since": ""
+      },
+      {
+        "name": "trigger",
+        "type": "ReactNode",
+        "default": "-",
+        "since": ""
+      },
+      {
+        "name": "width",
+        "type": "number | string",
+        "default": "200",
+        "since": ""
+      },
+      {
+        "name": "zeroWidthTriggerStyle",
+        "type": "object",
+        "default": "-",
+        "since": ""
+      },
+      {
+        "name": "onBreakpoint",
+        "type": "(broken) => {}",
+        "default": "-",
+        "since": ""
+      },
+      {
+        "name": "onCollapse",
+        "type": "(collapsed, type) => {}",
+        "default": "-",
+        "since": ""
+      }
+    ]
+  },
+  "commonProps": [
+    {
+      "name": "className",
+      "type": "string",
+      "default": "-",
+      "description": "Additional CSS class",
+      "descriptionZh": "额外的 CSS 类名"
+    },
+    {
+      "name": "style",
+      "type": "CSSProperties",
+      "default": "-",
+      "description": "Additional style",
+      "descriptionZh": "额外的样式"
+    },
+    {
+      "name": "rootClassName",
+      "type": "string",
+      "default": "-",
+      "description": "ClassName on the root element",
+      "descriptionZh": "根元素的类名"
+    }
+  ],
+  "htmlElement": "div"
+}

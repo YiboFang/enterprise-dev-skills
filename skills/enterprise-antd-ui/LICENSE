@@ -1,0 +1,25 @@
+enterprise-antd-ui 1.1.0
+Rights status and third-party attribution / 权利状态与第三方署名
+
+This source distribution does not declare a public license for the original
+skill. No additional permission to publish, sublicense or redistribute it is
+granted by this notice. Confirm the terms applicable to your use with the
+rights holder. The distribution identifies no public source repository.
+This notice does not restrict permissions already granted for other works.
+
+本文件记录权利状态。技能原创部分尚未声明公开许可，也未指定公开源码仓库。
+使用和分发范围由权利人确认。本声明不改变第三方材料已有的许可。
+
+The review guidance in references/check.md adapts visual and writing checks
+from unslop by Damir Sokolovsky for Chinese and English enterprise interfaces.
+Original: https://github.com/heydamir/unslop
+License for that material: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Changes include selective checks, local wording and a shorter review workflow.
+
+CLI packages are fetched separately. Their package metadata at the recorded
+baseline identifies the following licenses. Dependencies have their own terms.
+@ant-design/cli (MIT), https://github.com/ant-design/ant-design-cli
+@atlaskit/ads-cli (Apache-2.0), https://atlaskit.atlassian.com/packages/design-system/ads-cli
+https://bitbucket.org/atlassian/atlassian-frontend-mirror
+See references/check.md for additional references and release.json for versions.
+Neither upstream project is the publisher of this skill.

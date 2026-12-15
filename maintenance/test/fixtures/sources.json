@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-14",
+  "sources": {
+    "theme-ant.json": {
+      "source": "ant design.md --format json",
+      "sha256": "45e874007971addb399c9f743f1b79d8957f2e2568605efd6b335208307e38df"
+    },
+    "layout-zh.json": {
+      "source": "ant doc Layout --lang zh --format json",
+      "sha256": "9f9b2e479a48c409d0c158148a79b6c1dc8f6975a0ac03206bb3bfe5ce0e9e2c"
+    },
+    "grid-zh.json": {
+      "source": "ant doc Grid --lang zh --format json",
+      "sha256": "130d1f6f7e0f227c4e353f24c23e9a536c7a3118fce5feef1a18f62cb3d82772"
+    },
+    "sider-zh.json": {
+      "source": "ant info Layout --lang zh --format json",
+      "sha256": "3c0f6b599e9ee4fef4cc0048e76c2f8419afe1c592fa4eb05688ea3e68d5e6b2"
+    },
+    "basic-zh.json": {
+      "source": "ant demo Grid basic --lang zh --format json",
+      "sha256": "cedbf22358052c41739e0980a3d1c24d6d25ec72c5e6b2b722d82c9b6662fb29"
+    },
+    "gutter-zh.json": {
+      "source": "ant demo Grid gutter --lang zh --format json",
+      "sha256": "935217fdc84db4b9bad1d77e9a22b7ebeac3ba0f1318fbb87e28beded67f26c8"
+    },
+    "layout-en.json": {
+      "source": "ant doc Layout --lang en --format json",
+      "sha256": "0db5ebae7bd0a9d154b6bd6fbc130c43aba61ee6fd0a48bdd717cb12ccd82ab1"
+    },
+    "grid-en.json": {
+      "source": "ant doc Grid --lang en --format json",
+      "sha256": "8f3603d0ce29c865ce4a4473a7e22c83d42c2e49c9c513bb124799d71f0c8a68"
+    },
+    "sider-en.json": {
+      "source": "ant info Layout --lang en --format json",
+      "sha256": "4eee0a210e4154d345eec0d184c4454726e47ba4b69fc345be9134eaf95e3498"
+    },
+    "basic-en.json": {
+      "source": "ant demo Grid basic --lang en --format json",
+      "sha256": "cedbf22358052c41739e0980a3d1c24d6d25ec72c5e6b2b722d82c9b6662fb29"
+    },
+    "gutter-en.json": {
+      "source": "ant demo Grid gutter --lang en --format json",
+      "sha256": "935217fdc84db4b9bad1d77e9a22b7ebeac3ba0f1318fbb87e28beded67f26c8"
+    },
+    "theme-ads.json": {
+      "source": "ads token --all --json",
+      "sha256": "f59eea0b59754654bbed0a299bad5535ef658b471ab6c506f16b33ee7145f89d"
+    },
+    "ads-layout.json": {
+      "source": "ads batch --json --command docs layout --command component Grid --command component TopNav --command component Dynamic table",
+      "sha256": "3a981c55a046a07053ad548d1fb4c16f3f40c5691fc52a8e29e24e208bfc7a8b"
+    },
+    "ads-grid.txt": {
+      "source": "https://atlassian.design/foundations/grid",
+      "sha256": "408809db719ac323977fa79a54a9d90df076fa61fda3b6f4d7e8530e18454333"
+    },
+    "ant-list.en.md": {
+      "source": "https://raw.githubusercontent.com/ant-design/ant-design/master/docs/spec/research-list.en-US.md",
+      "sha256": "d15b5fc8f40f7bf531c07ae26247e52bef2afd7336e26a0677ac0de864c3178c"
+    },
+    "ant-list.zh.md": {
+      "source": "https://raw.githubusercontent.com/ant-design/ant-design/master/docs/spec/research-list.zh-CN.md",
+      "sha256": "4fc2daf2496208dd42d3258249cd1779768bdc8e6b8821d1a4b8ccfec4cde645"
+    },
+    "ant-article.en.md": {
+      "source": "https://raw.githubusercontent.com/ant-design/ant-design/master/docs/spec/visualization-page.en-US.md",
+      "sha256": "d9dd64181fbc284d4fe3adb0a07cbd0638b2c6839b1235dcb0fbab8e4fbed4e5"
+    },
+    "list.tsx.txt": {
+      "source": "https://raw.githubusercontent.com/ant-design/ant-design-pro/master/src/pages/list/card-list/index.tsx",
+      "sha256": "c6ed9b5145319572f47d3b0cfb5fb0650a20dfb88b054b065f384e270d506073"
+    },
+    "analysis.tsx.txt": {
+      "source": "https://raw.githubusercontent.com/ant-design/ant-design-pro/master/src/pages/dashboard/analysis/index.tsx",
+      "sha256": "88fc94d296609e11cd5852389d99ad49d9cf2b29e6a0523e11916204294cb48a"
+    }
+  },
+  "ant": "6.7.4",
+  "ads": "1.0.27"
+}

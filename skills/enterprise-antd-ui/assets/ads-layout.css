@@ -1,0 +1,35 @@
+/* ADS Navigation System slots are outside the main-content grid. */
+.biz .ads-topnav { min-height:var(--ads-top,56px); display:flex; align-items:center; gap:var(--ui-sm); padding-inline:var(--ui-lg); border-bottom:1px solid var(--ui-divider) }
+.biz .ads-shell { display:flex; min-width:0; align-items:stretch }
+.biz .ads-sidenav,.biz .ads-panel { background:var(--ui-surface); overflow:auto; max-width:100% }
+.biz .ads-sidenav { width:var(--ads-side,320px); min-width:min(240px,100%); border-inline-end:1px solid var(--ui-divider) }
+.biz .ads-panel { border-inline-start:1px solid var(--ui-divider) }
+.biz .ads-main { min-width:0; flex:1 1 0% }
+.biz .ads-grid {
+  width:100%; margin-inline:auto; padding-inline:var(--ads-margin);
+  display:grid; grid-template-columns:repeat(var(--ads-cols),minmax(0,1fr)); gap:var(--ads-gap);
+  align-content:start; overflow-wrap:anywhere;
+}
+.biz .ads-grid > * {
+  --xxs:initial; --xs:initial; --s:initial; --m:initial; --l:initial; --xl:initial;
+  min-width:0; grid-column:span clamp(1,var(--ads-span),var(--ads-cols));
+}
+.biz .ads-stack { display:flex; flex-direction:column; min-width:0; gap:var(--ui-lg) }
+.biz .ads-inline { display:flex; flex-wrap:wrap; align-items:center; gap:var(--ui-sm); min-width:0 }
+.biz .ads-inline > * { min-width:0; max-width:100% }
+.biz .ads-grid .prose { max-width:100% }
+@media print {
+  .biz .ads-sidenav,.biz .ads-topnav,.biz .ads-panel { display:none }
+  .biz .ads-shell,.biz .ads-grid { display:block; padding:0 }
+}
+.biz .panel { border:0; border-radius:0; padding:var(--ui-lg) 0 }
+.biz .data th { background:var(--ui-bg); color:var(--ui-muted); font-size:.75rem; font-weight:600; border-bottom:2px solid var(--ui-divider) }
+.biz .data :is(th,td) { padding:var(--ui-sm) var(--ui-md) }
+.biz .btn { font-weight:500; border-color:transparent; background:var(--ui-head) }
+.biz .btn:not(.primary):hover:enabled { background:var(--ui-primary-bg); border-color:transparent }
+.biz .state[data-kind] { background:var(--tone-bg); color:var(--tone); padding:0 var(--ui-xs); font-size:.75rem; font-weight:600; border-radius:var(--ui-radius-sm) }
+.biz .state[data-kind]::before { content:none }
+.biz .state[data-kind=success] { --tone-bg:var(--ui-success-bg); --tone:var(--ui-success-ink) }
+.biz .state[data-kind=info] { --tone-bg:var(--ui-info-bg); --tone:var(--ui-info-ink) }
+.biz .state[data-kind=warning] { --tone-bg:var(--ui-warning-bg); --tone:var(--ui-warning-ink) }
+.biz .state[data-kind=error] { --tone-bg:var(--ui-error-bg); --tone:var(--ui-error-ink) }

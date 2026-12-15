@@ -1,0 +1,5 @@
+# Preserve the exact bytes of the verified skill and recorded upstream samples.
+* text=auto eol=lf
+skills/enterprise-antd-ui/** -text
+web/ChatGPT-web.txt -text
+maintenance/test/fixtures/** -text

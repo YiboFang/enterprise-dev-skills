@@ -1,0 +1,4 @@
+interface:
+  display_name: "企业前端与 HTML · Ant Design / Atlassian"
+  short_description: "Web 界面与可编辑 HTML 报告，默认 Ant Design，明确海外时用 Atlassian"
+  default_prompt: "使用 $enterprise-antd-ui 按官方页面模式、布局和主题实现或评审这个界面。"

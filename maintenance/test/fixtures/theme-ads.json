@@ -1,0 +1,2461 @@
+{
+  "type": "ads-cli/list-tokens",
+  "command": "token",
+  "ok": true,
+  "data": [
+    {
+      "name": "motion.avatar.enter",
+      "exampleValue": "150ms cubic-bezier(0.4, 1, 0.6, 1) ScaleIn80to100 backwards, 150ms cubic-bezier…"
+    },
+    {
+      "name": "motion.avatar.exit",
+      "exampleValue": "100ms cubic-bezier(0.6, 0, 0.8, 0.6) ScaleOut100to80 forwards, 100ms cubic-bezi…"
+    },
+    {
+      "name": "motion.avatar.hovered",
+      "exampleValue": "transform 250ms linear(0, 0.021, 0.058, 0.107, 0.164, 0.227, 0.292, 0.359, 0.42…"
+    },
+    {
+      "name": "motion.blanket.enter",
+      "exampleValue": "250ms cubic-bezier(0.4, 0, 0, 1) FadeIn0to100 backwards"
+    },
+    {
+      "name": "motion.blanket.exit",
+      "exampleValue": "200ms cubic-bezier(0.6, 0, 0.8, 0.6) FadeOut100to0 forwards"
+    },
+    {
+      "name": "motion.button.hovered",
+      "exampleValue": "background-color 150ms cubic-bezier(0.4, 1, 0.6, 1), border-color 150ms cubic-b…"
+    },
+    {
+      "name": "motion.button.pressed",
+      "exampleValue": "background-color 150ms cubic-bezier(0.4, 1, 0.6, 1), border-color 150ms cubic-b…"
+    },
+    {
+      "name": "motion.duration.instant",
+      "exampleValue": "0ms"
+    },
+    {
+      "name": "motion.duration.long",
+      "exampleValue": "250ms"
+    },
+    {
+      "name": "motion.duration.medium",
+      "exampleValue": "200ms"
+    },
+    {
+      "name": "motion.duration.short",
+      "exampleValue": "150ms"
+    },
+    {
+      "name": "motion.duration.xlong",
+      "exampleValue": "400ms"
+    },
+    {
+      "name": "motion.duration.xshort",
+      "exampleValue": "100ms"
+    },
+    {
+      "name": "motion.duration.xxlong",
+      "exampleValue": "600ms"
+    },
+    {
+      "name": "motion.duration.xxshort",
+      "exampleValue": "50ms"
+    },
+    {
+      "name": "motion.easing.in.practical",
+      "exampleValue": "cubic-bezier(0.6, 0, 0.8, 0.6)"
+    },
+    {
+      "name": "motion.easing.inout.bold",
+      "exampleValue": "cubic-bezier(0.4, 0, 0, 1)"
+    },
+    {
+      "name": "motion.easing.out.expo",
+      "exampleValue": "cubic-bezier(0.16, 1, 0.3, 1)"
+    },
+    {
+      "name": "motion.easing.out.practical",
+      "exampleValue": "cubic-bezier(0.4, 1, 0.6, 1)"
+    },
+    {
+      "name": "motion.easing.out.quart",
+      "exampleValue": "cubic-bezier(0.25, 1, 0.5, 1)"
+    },
+    {
+      "name": "motion.easing.out.bold",
+      "exampleValue": "cubic-bezier(0, 0.4, 0, 1)"
+    },
+    {
+      "name": "motion.flag.enter",
+      "exampleValue": "250ms cubic-bezier(0, 0.4, 0, 1) SlideIn50PercentLeft backwards, 250ms cubic-be…"
+    },
+    {
+      "name": "motion.flag.exit",
+      "exampleValue": "200ms cubic-bezier(0.6, 0, 0.8, 0.6) SlideOut15PercentLeft forwards, 200ms cubi…"
+    },
+    {
+      "name": "motion.flag.reposition",
+      "exampleValue": "transform 250ms cubic-bezier(0.4, 0, 0, 1)"
+    },
+    {
+      "name": "motion.floating.controls.follow.panel.enter",
+      "exampleValue": "transform 200ms cubic-bezier(0.16, 1, 0.3, 1)"
+    },
+    {
+      "name": "motion.floating.controls.follow.panel.exit",
+      "exampleValue": "transform 200ms cubic-bezier(0.25, 1, 0.5, 1)"
+    },
+    {
+      "name": "motion.form.message.enter",
+      "exampleValue": "150ms cubic-bezier(0.4, 1, 0.6, 1) SlideInBottom2px backwards, 150ms cubic-bezi…"
+    },
+    {
+      "name": "motion.form.message.exit",
+      "exampleValue": "100ms cubic-bezier(0.6, 0, 0.8, 0.6) SlideOutBottom2px forwards, 100ms cubic-be…"
+    },
+    {
+      "name": "motion.input",
+      "exampleValue": "background-color 150ms cubic-bezier(0.4, 1, 0.6, 1), border-color 150ms cubic-b…"
+    },
+    {
+      "name": "motion.input.selection",
+      "exampleValue": "background-color 150ms cubic-bezier(0.4, 1, 0.6, 1), border-color 150ms cubic-b…"
+    },
+    {
+      "name": "motion.input.toggle",
+      "exampleValue": "background-color 150ms cubic-bezier(0.4, 1, 0.6, 1), color 150ms cubic-bezier(0…"
+    },
+    {
+      "name": "motion.keyframe.fade.in",
+      "exampleValue": "FadeIn0to100"
+    },
+    {
+      "name": "motion.keyframe.fade.out",
+      "exampleValue": "FadeOut100to0"
+    },
+    {
+      "name": "motion.keyframe.grid.column.in",
+      "exampleValue": "GridColumnIn80to100"
+    },
+    {
+      "name": "motion.keyframe.grid.column.out",
+      "exampleValue": "GridColumnOut100to0"
+    },
+    {
+      "name": "motion.keyframe.scale.in.medium",
+      "exampleValue": "ScaleIn80to100"
+    },
+    {
+      "name": "motion.keyframe.scale.in.small",
+      "exampleValue": "ScaleIn95to100"
+    },
+    {
+      "name": "motion.keyframe.scale.out.medium",
+      "exampleValue": "ScaleOut100to80"
+    },
+    {
+      "name": "motion.keyframe.scale.out.small",
+      "exampleValue": "ScaleOut100to95"
+    },
+    {
+      "name": "motion.keyframe.slide.in.bottom.short",
+      "exampleValue": "SlideInBottom8px"
+    },
+    {
+      "name": "motion.keyframe.slide.in.left.half",
+      "exampleValue": "SlideIn50PercentLeft"
+    },
+    {
+      "name": "motion.keyframe.slide.in.left.short",
+      "exampleValue": "SlideInLeft8px"
+    },
+    {
+      "name": "motion.keyframe.slide.in.right.short",
+      "exampleValue": "SlideInRight8px"
+    },
+    {
+      "name": "motion.keyframe.slide.in.top.short",
+      "exampleValue": "SlideInTop8px"
+    },
+    {
+      "name": "motion.keyframe.slide.out.bottom.short",
+      "exampleValue": "SlideOutBottom4px"
+    },
+    {
+      "name": "motion.keyframe.slide.out.left.half",
+      "exampleValue": "SlideOut15PercentLeft"
+    },
+    {
+      "name": "motion.keyframe.slide.out.left.short",
+      "exampleValue": "SlideOutLeft4px"
+    },
+    {
+      "name": "motion.keyframe.slide.out.right.short",
+      "exampleValue": "SlideOutRight4px"
+    },
+    {
+      "name": "motion.keyframe.slide.out.top.short",
+      "exampleValue": "SlideOutTop4px"
+    },
+    {
+      "name": "motion.label.enter",
+      "exampleValue": "150ms cubic-bezier(0.4, 1, 0.6, 1) GridColumnIn80to100 backwards, 150ms cubic-b…"
+    },
+    {
+      "name": "motion.label.exit",
+      "exampleValue": "100ms cubic-bezier(0.6, 0, 0.8, 0.6) GridColumnOut100to0 forwards, 100ms cubic-…"
+    },
+    {
+      "name": "motion.listitem.hovered",
+      "exampleValue": "background-color 50ms cubic-bezier(0.4, 1, 0.6, 1), border-color 50ms cubic-bez…"
+    },
+    {
+      "name": "motion.listitem.pressed",
+      "exampleValue": "background-color 100ms cubic-bezier(0.4, 1, 0.6, 1), border-color 100ms cubic-b…"
+    },
+    {
+      "name": "motion.listitem.selected",
+      "exampleValue": "background-color 100ms cubic-bezier(0.4, 1, 0.6, 1), border-color 100ms cubic-b…"
+    },
+    {
+      "name": "motion.modal.enter",
+      "exampleValue": "250ms cubic-bezier(0.4, 0, 0, 1) ScaleIn95to100 backwards"
+    },
+    {
+      "name": "motion.modal.exit",
+      "exampleValue": "200ms cubic-bezier(0.6, 0, 0.8, 0.6) ScaleOut100to95 forwards"
+    },
+    {
+      "name": "motion.panel.content.enter",
+      "exampleValue": "150ms cubic-bezier(0.4, 1, 0.6, 1) FadeIn0to100 backwards"
+    },
+    {
+      "name": "motion.panel.content.exit",
+      "exampleValue": "50ms cubic-bezier(0.6, 0, 0.8, 0.6) FadeOut100to0 forwards"
+    },
+    {
+      "name": "motion.panel.content.open",
+      "exampleValue": "150ms cubic-bezier(0.16, 1, 0.3, 1) FadeIn0to100 100ms backwards"
+    },
+    {
+      "name": "motion.panel.enter",
+      "exampleValue": "200ms cubic-bezier(0.16, 1, 0.3, 1) SlideIn100PercentRight backwards"
+    },
+    {
+      "name": "motion.panel.enter.left",
+      "exampleValue": "200ms cubic-bezier(0.16, 1, 0.3, 1) SlideIn100PercentLeft backwards"
+    },
+    {
+      "name": "motion.panel.enter.right",
+      "exampleValue": "200ms cubic-bezier(0.16, 1, 0.3, 1) SlideIn100PercentRight backwards"
+    },
+    {
+      "name": "motion.panel.exit",
+      "exampleValue": "200ms cubic-bezier(0.25, 1, 0.5, 1) SlideOut100PercentRight forwards"
+    },
+    {
+      "name": "motion.panel.exit.left",
+      "exampleValue": "200ms cubic-bezier(0.25, 1, 0.5, 1) SlideOut100PercentLeft forwards"
+    },
+    {
+      "name": "motion.panel.exit.right",
+      "exampleValue": "200ms cubic-bezier(0.25, 1, 0.5, 1) SlideOut100PercentRight forwards"
+    },
+    {
+      "name": "motion.popup.enter.bottom",
+      "exampleValue": "150ms cubic-bezier(0.4, 1, 0.6, 1) SlideInBottom8px backwards, 150ms cubic-bezi…"
+    },
+    {
+      "name": "motion.popup.enter.left",
+      "exampleValue": "150ms cubic-bezier(0.4, 1, 0.6, 1) SlideInLeft8px backwards, 150ms cubic-bezier…"
+    },
+    {
+      "name": "motion.popup.enter.right",
+      "exampleValue": "150ms cubic-bezier(0.4, 1, 0.6, 1) SlideInRight8px backwards, 150ms cubic-bezie…"
+    },
+    {
+      "name": "motion.popup.enter.top",
+      "exampleValue": "150ms cubic-bezier(0.4, 1, 0.6, 1) SlideInTop8px backwards, 150ms cubic-bezier(…"
+    },
+    {
+      "name": "motion.popup.exit.bottom",
+      "exampleValue": "100ms cubic-bezier(0.6, 0, 0.8, 0.6) SlideOutBottom4px forwards, 100ms cubic-be…"
+    },
+    {
+      "name": "motion.popup.exit.left",
+      "exampleValue": "100ms cubic-bezier(0.6, 0, 0.8, 0.6) SlideOutLeft4px forwards, 100ms cubic-bezi…"
+    },
+    {
+      "name": "motion.popup.exit.right",
+      "exampleValue": "100ms cubic-bezier(0.6, 0, 0.8, 0.6) SlideOutRight4px forwards, 100ms cubic-bez…"
+    },
+    {
+      "name": "motion.popup.exit.top",
+      "exampleValue": "100ms cubic-bezier(0.6, 0, 0.8, 0.6) SlideOutTop4px forwards, 100ms cubic-bezie…"
+    },
+    {
+      "name": "motion.sidenav.enter.left",
+      "exampleValue": "200ms cubic-bezier(0.16, 1, 0.3, 1) SlideIn100PercentLeft backwards"
+    },
+    {
+      "name": "motion.sidenav.enter.right",
+      "exampleValue": "200ms cubic-bezier(0.16, 1, 0.3, 1) SlideIn100PercentRight backwards"
+    },
+    {
+      "name": "motion.sidenav.exit.left",
+      "exampleValue": "200ms cubic-bezier(0.25, 1, 0.5, 1) SlideOut100PercentLeft forwards"
+    },
+    {
+      "name": "motion.sidenav.exit.right",
+      "exampleValue": "200ms cubic-bezier(0.25, 1, 0.5, 1) SlideOut100PercentRight forwards"
+    },
+    {
+      "name": "motion.spotlight.enter",
+      "exampleValue": "250ms cubic-bezier(0.4, 0, 0, 1) ScaleIn95to100 backwards, 250ms cubic-bezier(0…"
+    },
+    {
+      "name": "motion.spotlight.exit",
+      "exampleValue": "200ms cubic-bezier(0.6, 0, 0.8, 0.6) ScaleOut100to95 forwards, 200ms cubic-bezi…"
+    },
+    {
+      "name": "motion.tab",
+      "exampleValue": "color 150ms cubic-bezier(0.4, 1, 0.6, 1), opacity 150ms cubic-bezier(0.4, 1, 0.…"
+    },
+    {
+      "name": "motion.tab.indicator.enter.left",
+      "exampleValue": "150ms cubic-bezier(0, 0.4, 0, 1) SlideInRight8px backwards, 150ms cubic-bezier(…"
+    },
+    {
+      "name": "motion.tab.indicator.enter.right",
+      "exampleValue": "150ms cubic-bezier(0, 0.4, 0, 1) SlideInLeft8px backwards, 150ms cubic-bezier(0…"
+    },
+    {
+      "name": "motion.tab.indicator.exit.left",
+      "exampleValue": "100ms cubic-bezier(0.6, 0, 0.8, 0.6) SlideOutLeft8px forwards, 100ms cubic-bezi…"
+    },
+    {
+      "name": "motion.tab.indicator.exit.right",
+      "exampleValue": "100ms cubic-bezier(0.6, 0, 0.8, 0.6) SlideOutRight8px forwards, 100ms cubic-bez…"
+    },
+    {
+      "name": "color.background.accent.lime.subtlest",
+      "exampleValue": "#EFFFD6"
+    },
+    {
+      "name": "color.background.accent.lime.subtlest.hovered",
+      "exampleValue": "#D3F1A7"
+    },
+    {
+      "name": "color.background.accent.lime.subtlest.pressed",
+      "exampleValue": "#BDE97C"
+    },
+    {
+      "name": "color.background.accent.lime.subtler",
+      "exampleValue": "#D3F1A7"
+    },
+    {
+      "name": "color.background.accent.lime.subtler.hovered",
+      "exampleValue": "#BDE97C"
+    },
+    {
+      "name": "color.background.accent.lime.subtler.pressed",
+      "exampleValue": "#B3DF72"
+    },
+    {
+      "name": "color.background.accent.lime.subtle",
+      "exampleValue": "#94C748"
+    },
+    {
+      "name": "color.background.accent.lime.subtle.hovered",
+      "exampleValue": "#B3DF72"
+    },
+    {
+      "name": "color.background.accent.lime.subtle.pressed",
+      "exampleValue": "#BDE97C"
+    },
+    {
+      "name": "color.background.accent.lime.bolder",
+      "exampleValue": "#5B7F24"
+    },
+    {
+      "name": "color.background.accent.lime.bolder.hovered",
+      "exampleValue": "#4C6B1F"
+    },
+    {
+      "name": "color.background.accent.lime.bolder.pressed",
+      "exampleValue": "#3F5224"
+    },
+    {
+      "name": "color.background.accent.red.subtlest",
+      "exampleValue": "#FFECEB"
+    },
+    {
+      "name": "color.background.accent.red.subtlest.hovered",
+      "exampleValue": "#FFD5D2"
+    },
+    {
+      "name": "color.background.accent.red.subtlest.pressed",
+      "exampleValue": "#FFB8B2"
+    },
+    {
+      "name": "color.background.accent.red.subtler",
+      "exampleValue": "#FFD5D2"
+    },
+    {
+      "name": "color.background.accent.red.subtler.hovered",
+      "exampleValue": "#FFB8B2"
+    },
+    {
+      "name": "color.background.accent.red.subtler.pressed",
+      "exampleValue": "#FD9891"
+    },
+    {
+      "name": "color.background.accent.red.subtle",
+      "exampleValue": "#F87168"
+    },
+    {
+      "name": "color.background.accent.red.subtle.hovered",
+      "exampleValue": "#FD9891"
+    },
+    {
+      "name": "color.background.accent.red.subtle.pressed",
+      "exampleValue": "#FFB8B2"
+    },
+    {
+      "name": "color.background.accent.red.bolder",
+      "exampleValue": "#C9372C"
+    },
+    {
+      "name": "color.background.accent.red.bolder.hovered",
+      "exampleValue": "#AE2E24"
+    },
+    {
+      "name": "color.background.accent.red.bolder.pressed",
+      "exampleValue": "#872821"
+    },
+    {
+      "name": "color.background.accent.orange.subtlest",
+      "exampleValue": "#FFF5DB"
+    },
+    {
+      "name": "color.background.accent.orange.subtlest.hovered",
+      "exampleValue": "#FCE4A6"
+    },
+    {
+      "name": "color.background.accent.orange.subtlest.pressed",
+      "exampleValue": "#FBD779"
+    },
+    {
+      "name": "color.background.accent.orange.subtler",
+      "exampleValue": "#FCE4A6"
+    },
+    {
+      "name": "color.background.accent.orange.subtler.hovered",
+      "exampleValue": "#FBD779"
+    },
+    {
+      "name": "color.background.accent.orange.subtler.pressed",
+      "exampleValue": "#FBC828"
+    },
+    {
+      "name": "color.background.accent.orange.subtle",
+      "exampleValue": "#FCA700"
+    },
+    {
+      "name": "color.background.accent.orange.subtle.hovered",
+      "exampleValue": "#FBC828"
+    },
+    {
+      "name": "color.background.accent.orange.subtle.pressed",
+      "exampleValue": "#FBD779"
+    },
+    {
+      "name": "color.background.accent.orange.bolder",
+      "exampleValue": "#BD5B00"
+    },
+    {
+      "name": "color.background.accent.orange.bolder.hovered",
+      "exampleValue": "#9E4C00"
+    },
+    {
+      "name": "color.background.accent.orange.bolder.pressed",
+      "exampleValue": "#7A3B00"
+    },
+    {
+      "name": "color.background.accent.yellow.subtlest",
+      "exampleValue": "#FEF7C8"
+    },
+    {
+      "name": "color.background.accent.yellow.subtlest.hovered",
+      "exampleValue": "#F5E989"
+    },
+    {
+      "name": "color.background.accent.yellow.subtlest.pressed",
+      "exampleValue": "#EFDD4E"
+    },
+    {
+      "name": "color.background.accent.yellow.subtler",
+      "exampleValue": "#F5E989"
+    },
+    {
+      "name": "color.background.accent.yellow.subtler.hovered",
+      "exampleValue": "#EFDD4E"
+    },
+    {
+      "name": "color.background.accent.yellow.subtler.pressed",
+      "exampleValue": "#EED12B"
+    },
+    {
+      "name": "color.background.accent.yellow.subtle",
+      "exampleValue": "#EED12B"
+    },
+    {
+      "name": "color.background.accent.yellow.subtle.hovered",
+      "exampleValue": "#DDB30E"
+    },
+    {
+      "name": "color.background.accent.yellow.subtle.pressed",
+      "exampleValue": "#EFDD4E"
+    },
+    {
+      "name": "color.background.accent.yellow.bolder",
+      "exampleValue": "#946F00"
+    },
+    {
+      "name": "color.background.accent.yellow.bolder.hovered",
+      "exampleValue": "#7F5F01"
+    },
+    {
+      "name": "color.background.accent.yellow.bolder.pressed",
+      "exampleValue": "#614A05"
+    },
+    {
+      "name": "color.background.accent.green.subtlest",
+      "exampleValue": "#DCFFF1"
+    },
+    {
+      "name": "color.background.accent.green.subtlest.hovered",
+      "exampleValue": "#BAF3DB"
+    },
+    {
+      "name": "color.background.accent.green.subtlest.pressed",
+      "exampleValue": "#97EDC9"
+    },
+    {
+      "name": "color.background.accent.green.subtler",
+      "exampleValue": "#BAF3DB"
+    },
+    {
+      "name": "color.background.accent.green.subtler.hovered",
+      "exampleValue": "#97EDC9"
+    },
+    {
+      "name": "color.background.accent.green.subtler.pressed",
+      "exampleValue": "#7EE2B8"
+    },
+    {
+      "name": "color.background.accent.green.subtle",
+      "exampleValue": "#4BCE97"
+    },
+    {
+      "name": "color.background.accent.green.subtle.hovered",
+      "exampleValue": "#7EE2B8"
+    },
+    {
+      "name": "color.background.accent.green.subtle.pressed",
+      "exampleValue": "#97EDC9"
+    },
+    {
+      "name": "color.background.accent.green.bolder",
+      "exampleValue": "#1F845A"
+    },
+    {
+      "name": "color.background.accent.green.bolder.hovered",
+      "exampleValue": "#216E4E"
+    },
+    {
+      "name": "color.background.accent.green.bolder.pressed",
+      "exampleValue": "#19573D"
+    },
+    {
+      "name": "color.background.accent.teal.subtlest",
+      "exampleValue": "#E7F9FF"
+    },
+    {
+      "name": "color.background.accent.teal.subtlest.hovered",
+      "exampleValue": "#C6EDFB"
+    },
+    {
+      "name": "color.background.accent.teal.subtlest.pressed",
+      "exampleValue": "#B1E4F7"
+    },
+    {
+      "name": "color.background.accent.teal.subtler",
+      "exampleValue": "#C6EDFB"
+    },
+    {
+      "name": "color.background.accent.teal.subtler.hovered",
+      "exampleValue": "#B1E4F7"
+    },
+    {
+      "name": "color.background.accent.teal.subtler.pressed",
+      "exampleValue": "#9DD9EE"
+    },
+    {
+      "name": "color.background.accent.teal.subtle",
+      "exampleValue": "#6CC3E0"
+    },
+    {
+      "name": "color.background.accent.teal.subtle.hovered",
+      "exampleValue": "#9DD9EE"
+    },
+    {
+      "name": "color.background.accent.teal.subtle.pressed",
+      "exampleValue": "#B1E4F7"
+    },
+    {
+      "name": "color.background.accent.teal.bolder",
+      "exampleValue": "#227D9B"
+    },
+    {
+      "name": "color.background.accent.teal.bolder.hovered",
+      "exampleValue": "#206A83"
+    },
+    {
+      "name": "color.background.accent.teal.bolder.pressed",
+      "exampleValue": "#1A5265"
+    },
+    {
+      "name": "color.background.accent.blue.subtlest",
+      "exampleValue": "#E9F2FE"
+    },
+    {
+      "name": "color.background.accent.blue.subtlest.hovered",
+      "exampleValue": "#CFE1FD"
+    },
+    {
+      "name": "color.background.accent.blue.subtlest.pressed",
+      "exampleValue": "#ADCBFB"
+    },
+    {
+      "name": "color.background.accent.blue.subtler",
+      "exampleValue": "#CFE1FD"
+    },
+    {
+      "name": "color.background.accent.blue.subtler.hovered",
+      "exampleValue": "#ADCBFB"
+    },
+    {
+      "name": "color.background.accent.blue.subtler.pressed",
+      "exampleValue": "#8FB8F6"
+    },
+    {
+      "name": "color.background.accent.blue.subtle",
+      "exampleValue": "#669DF1"
+    },
+    {
+      "name": "color.background.accent.blue.subtle.hovered",
+      "exampleValue": "#8FB8F6"
+    },
+    {
+      "name": "color.background.accent.blue.subtle.pressed",
+      "exampleValue": "#ADCBFB"
+    },
+    {
+      "name": "color.background.accent.blue.bolder",
+      "exampleValue": "#1868DB"
+    },
+    {
+      "name": "color.background.accent.blue.bolder.hovered",
+      "exampleValue": "#1558BC"
+    },
+    {
+      "name": "color.background.accent.blue.bolder.pressed",
+      "exampleValue": "#144794"
+    },
+    {
+      "name": "color.background.accent.purple.subtlest",
+      "exampleValue": "#F8EEFE"
+    },
+    {
+      "name": "color.background.accent.purple.subtlest.hovered",
+      "exampleValue": "#EED7FC"
+    },
+    {
+      "name": "color.background.accent.purple.subtlest.pressed",
+      "exampleValue": "#E3BDFA"
+    },
+    {
+      "name": "color.background.accent.purple.subtler",
+      "exampleValue": "#EED7FC"
+    },
+    {
+      "name": "color.background.accent.purple.subtler.hovered",
+      "exampleValue": "#E3BDFA"
+    },
+    {
+      "name": "color.background.accent.purple.subtler.pressed",
+      "exampleValue": "#D8A0F7"
+    },
+    {
+      "name": "color.background.accent.purple.subtle",
+      "exampleValue": "#C97CF4"
+    },
+    {
+      "name": "color.background.accent.purple.subtle.hovered",
+      "exampleValue": "#D8A0F7"
+    },
+    {
+      "name": "color.background.accent.purple.subtle.pressed",
+      "exampleValue": "#E3BDFA"
+    },
+    {
+      "name": "color.background.accent.purple.bolder",
+      "exampleValue": "#964AC0"
+    },
+    {
+      "name": "color.background.accent.purple.bolder.hovered",
+      "exampleValue": "#803FA5"
+    },
+    {
+      "name": "color.background.accent.purple.bolder.pressed",
+      "exampleValue": "#673286"
+    },
+    {
+      "name": "color.background.accent.magenta.subtlest",
+      "exampleValue": "#FFECF8"
+    },
+    {
+      "name": "color.background.accent.magenta.subtlest.hovered",
+      "exampleValue": "#FDD0EC"
+    },
+    {
+      "name": "color.background.accent.magenta.subtlest.pressed",
+      "exampleValue": "#FCB6E1"
+    },
+    {
+      "name": "color.background.accent.magenta.subtler",
+      "exampleValue": "#FDD0EC"
+    },
+    {
+      "name": "color.background.accent.magenta.subtler.hovered",
+      "exampleValue": "#FCB6E1"
+    },
+    {
+      "name": "color.background.accent.magenta.subtler.pressed",
+      "exampleValue": "#F797D2"
+    },
+    {
+      "name": "color.background.accent.magenta.subtle",
+      "exampleValue": "#E774BB"
+    },
+    {
+      "name": "color.background.accent.magenta.subtle.hovered",
+      "exampleValue": "#F797D2"
+    },
+    {
+      "name": "color.background.accent.magenta.subtle.pressed",
+      "exampleValue": "#FCB6E1"
+    },
+    {
+      "name": "color.background.accent.magenta.bolder",
+      "exampleValue": "#AE4787"
+    },
+    {
+      "name": "color.background.accent.magenta.bolder.hovered",
+      "exampleValue": "#943D73"
+    },
+    {
+      "name": "color.background.accent.magenta.bolder.pressed",
+      "exampleValue": "#77325B"
+    },
+    {
+      "name": "color.background.accent.gray.subtlest",
+      "exampleValue": "#F0F1F2"
+    },
+    {
+      "name": "color.background.accent.gray.subtlest.hovered",
+      "exampleValue": "#DDDEE1"
+    },
+    {
+      "name": "color.background.accent.gray.subtlest.pressed",
+      "exampleValue": "#B7B9BE"
+    },
+    {
+      "name": "color.background.accent.gray.subtler",
+      "exampleValue": "#DDDEE1"
+    },
+    {
+      "name": "color.background.accent.gray.subtler.hovered",
+      "exampleValue": "#B7B9BE"
+    },
+    {
+      "name": "color.background.accent.gray.subtler.pressed",
+      "exampleValue": "#8C8F97"
+    },
+    {
+      "name": "color.background.accent.gray.subtle",
+      "exampleValue": "#8C8F97"
+    },
+    {
+      "name": "color.background.accent.gray.subtle.hovered",
+      "exampleValue": "#B7B9BE"
+    },
+    {
+      "name": "color.background.accent.gray.subtle.pressed",
+      "exampleValue": "#DDDEE1"
+    },
+    {
+      "name": "color.background.accent.gray.bolder",
+      "exampleValue": "#6B6E76"
+    },
+    {
+      "name": "color.background.accent.gray.bolder.hovered",
+      "exampleValue": "#505258"
+    },
+    {
+      "name": "color.background.accent.gray.bolder.pressed",
+      "exampleValue": "#3B3D42"
+    },
+    {
+      "name": "color.background.code.added.highlight",
+      "exampleValue": "#DCFFF1"
+    },
+    {
+      "name": "color.background.code.added.line",
+      "exampleValue": "#BAF3DB66"
+    },
+    {
+      "name": "color.background.code.default",
+      "exampleValue": "#FFFFFF"
+    },
+    {
+      "name": "color.background.code.gutter",
+      "exampleValue": "#F0F1F2"
+    },
+    {
+      "name": "color.background.code.highlight",
+      "exampleValue": "#F0F1F2"
+    },
+    {
+      "name": "color.background.code.removed.highlight",
+      "exampleValue": "#FFECEB"
+    },
+    {
+      "name": "color.background.code.removed.line",
+      "exampleValue": "#FFD5D266"
+    },
+    {
+      "name": "color.background.disabled",
+      "exampleValue": "#0515240F"
+    },
+    {
+      "name": "color.background.draghandle",
+      "exampleValue": "#1868DB"
+    },
+    {
+      "name": "color.background.droptarget",
+      "exampleValue": "#E9F2FE"
+    },
+    {
+      "name": "color.background.droptarget.hovered",
+      "exampleValue": "#CFE1FD"
+    },
+    {
+      "name": "color.background.input",
+      "exampleValue": "#FFFFFF"
+    },
+    {
+      "name": "color.background.input.hovered",
+      "exampleValue": "#F8F8F8"
+    },
+    {
+      "name": "color.background.input.pressed",
+      "exampleValue": "#FFFFFF"
+    },
+    {
+      "name": "color.background.inverse.subtle",
+      "exampleValue": "#00000029"
+    },
+    {
+      "name": "color.background.inverse.subtle.hovered",
+      "exampleValue": "#0000003D"
+    },
+    {
+      "name": "color.background.inverse.subtle.pressed",
+      "exampleValue": "#00000052"
+    },
+    {
+      "name": "color.background.neutral",
+      "exampleValue": "#0515240F"
+    },
+    {
+      "name": "color.background.neutral.hovered",
+      "exampleValue": "#0B120E24"
+    },
+    {
+      "name": "color.background.neutral.pressed",
+      "exampleValue": "#080F214A"
+    },
+    {
+      "name": "color.background.neutral.subtle",
+      "exampleValue": "#00000000"
+    },
+    {
+      "name": "color.background.neutral.subtle.hovered",
+      "exampleValue": "#0515240F"
+    },
+    {
+      "name": "color.background.neutral.subtle.pressed",
+      "exampleValue": "#0B120E24"
+    },
+    {
+      "name": "color.background.neutral.bold",
+      "exampleValue": "#292A2E"
+    },
+    {
+      "name": "color.background.neutral.bold.hovered",
+      "exampleValue": "#3B3D42"
+    },
+    {
+      "name": "color.background.neutral.bold.pressed",
+      "exampleValue": "#505258"
+    },
+    {
+      "name": "color.background.selected",
+      "exampleValue": "#E9F2FE"
+    },
+    {
+      "name": "color.background.selected.hovered",
+      "exampleValue": "#CFE1FD"
+    },
+    {
+      "name": "color.background.selected.pressed",
+      "exampleValue": "#8FB8F6"
+    },
+    {
+      "name": "color.background.selected.bold",
+      "exampleValue": "#1868DB"
+    },
+    {
+      "name": "color.background.selected.bold.hovered",
+      "exampleValue": "#1558BC"
+    },
+    {
+      "name": "color.background.selected.bold.pressed",
+      "exampleValue": "#123263"
+    },
+    {
+      "name": "color.background.brand.subtlest",
+      "exampleValue": "#E9F2FE"
+    },
+    {
+      "name": "color.background.brand.subtlest.hovered",
+      "exampleValue": "#CFE1FD"
+    },
+    {
+      "name": "color.background.brand.subtlest.pressed",
+      "exampleValue": "#ADCBFB"
+    },
+    {
+      "name": "color.background.brand.bold",
+      "exampleValue": "#1868DB"
+    },
+    {
+      "name": "color.background.brand.bold.hovered",
+      "exampleValue": "#1558BC"
+    },
+    {
+      "name": "color.background.brand.bold.pressed",
+      "exampleValue": "#144794"
+    },
+    {
+      "name": "color.background.brand.boldest",
+      "exampleValue": "#1C2B42"
+    },
+    {
+      "name": "color.background.brand.boldest.hovered",
+      "exampleValue": "#123263"
+    },
+    {
+      "name": "color.background.brand.boldest.pressed",
+      "exampleValue": "#144794"
+    },
+    {
+      "name": "color.background.danger",
+      "exampleValue": "#FFECEB"
+    },
+    {
+      "name": "color.background.danger.hovered",
+      "exampleValue": "#FFD5D2"
+    },
+    {
+      "name": "color.background.danger.pressed",
+      "exampleValue": "#FFB8B2"
+    },
+    {
+      "name": "color.background.danger.subtler",
+      "exampleValue": "#FFD5D2"
+    },
+    {
+      "name": "color.background.danger.subtler.hovered",
+      "exampleValue": "#FFB8B2"
+    },
+    {
+      "name": "color.background.danger.subtler.pressed",
+      "exampleValue": "#FD9891"
+    },
+    {
+      "name": "color.background.danger.subtle",
+      "exampleValue": "#FD9891"
+    },
+    {
+      "name": "color.background.danger.bold",
+      "exampleValue": "#C9372C"
+    },
+    {
+      "name": "color.background.danger.bold.hovered",
+      "exampleValue": "#AE2E24"
+    },
+    {
+      "name": "color.background.danger.bold.pressed",
+      "exampleValue": "#872821"
+    },
+    {
+      "name": "color.background.warning",
+      "exampleValue": "#FFF5DB"
+    },
+    {
+      "name": "color.background.warning.hovered",
+      "exampleValue": "#FCE4A6"
+    },
+    {
+      "name": "color.background.warning.pressed",
+      "exampleValue": "#FBD779"
+    },
+    {
+      "name": "color.background.warning.subtler",
+      "exampleValue": "#FCE4A6"
+    },
+    {
+      "name": "color.background.warning.subtler.hovered",
+      "exampleValue": "#FBD779"
+    },
+    {
+      "name": "color.background.warning.subtler.pressed",
+      "exampleValue": "#FBC828"
+    },
+    {
+      "name": "color.background.warning.subtle",
+      "exampleValue": "#FBD779"
+    },
+    {
+      "name": "color.background.warning.bold",
+      "exampleValue": "#FBC828"
+    },
+    {
+      "name": "color.background.warning.bold.hovered",
+      "exampleValue": "#FCA700"
+    },
+    {
+      "name": "color.background.warning.bold.pressed",
+      "exampleValue": "#F68909"
+    },
+    {
+      "name": "color.background.success",
+      "exampleValue": "#EFFFD6"
+    },
+    {
+      "name": "color.background.success.hovered",
+      "exampleValue": "#D3F1A7"
+    },
+    {
+      "name": "color.background.success.pressed",
+      "exampleValue": "#BDE97C"
+    },
+    {
+      "name": "color.background.success.subtler",
+      "exampleValue": "#D3F1A7"
+    },
+    {
+      "name": "color.background.success.subtler.hovered",
+      "exampleValue": "#BDE97C"
+    },
+    {
+      "name": "color.background.success.subtler.pressed",
+      "exampleValue": "#B3DF72"
+    },
+    {
+      "name": "color.background.success.subtle",
+      "exampleValue": "#B3DF72"
+    },
+    {
+      "name": "color.background.success.bold",
+      "exampleValue": "#5B7F24"
+    },
+    {
+      "name": "color.background.success.bold.hovered",
+      "exampleValue": "#4C6B1F"
+    },
+    {
+      "name": "color.background.success.bold.pressed",
+      "exampleValue": "#3F5224"
+    },
+    {
+      "name": "color.background.discovery",
+      "exampleValue": "#F8EEFE"
+    },
+    {
+      "name": "color.background.discovery.hovered",
+      "exampleValue": "#EED7FC"
+    },
+    {
+      "name": "color.background.discovery.pressed",
+      "exampleValue": "#E3BDFA"
+    },
+    {
+      "name": "color.background.discovery.subtler",
+      "exampleValue": "#EED7FC"
+    },
+    {
+      "name": "color.background.discovery.subtler.hovered",
+      "exampleValue": "#E3BDFA"
+    },
+    {
+      "name": "color.background.discovery.subtler.pressed",
+      "exampleValue": "#D8A0F7"
+    },
+    {
+      "name": "color.background.discovery.subtle",
+      "exampleValue": "#D8A0F7"
+    },
+    {
+      "name": "color.background.discovery.bold",
+      "exampleValue": "#964AC0"
+    },
+    {
+      "name": "color.background.discovery.bold.hovered",
+      "exampleValue": "#803FA5"
+    },
+    {
+      "name": "color.background.discovery.bold.pressed",
+      "exampleValue": "#673286"
+    },
+    {
+      "name": "color.background.information",
+      "exampleValue": "#E9F2FE"
+    },
+    {
+      "name": "color.background.information.hovered",
+      "exampleValue": "#CFE1FD"
+    },
+    {
+      "name": "color.background.information.pressed",
+      "exampleValue": "#ADCBFB"
+    },
+    {
+      "name": "color.background.information.subtler",
+      "exampleValue": "#CFE1FD"
+    },
+    {
+      "name": "color.background.information.subtler.hovered",
+      "exampleValue": "#ADCBFB"
+    },
+    {
+      "name": "color.background.information.subtler.pressed",
+      "exampleValue": "#8FB8F6"
+    },
+    {
+      "name": "color.background.information.subtle",
+      "exampleValue": "#8FB8F6"
+    },
+    {
+      "name": "color.background.information.bold",
+      "exampleValue": "#1868DB"
+    },
+    {
+      "name": "color.background.information.bold.hovered",
+      "exampleValue": "#1558BC"
+    },
+    {
+      "name": "color.background.information.bold.pressed",
+      "exampleValue": "#144794"
+    },
+    {
+      "name": "color.border",
+      "exampleValue": "#0B120E24"
+    },
+    {
+      "name": "color.border.accent.lime",
+      "exampleValue": "#6A9A23"
+    },
+    {
+      "name": "color.border.accent.lime.subtle",
+      "exampleValue": "#B3DF72"
+    },
+    {
+      "name": "color.border.accent.red",
+      "exampleValue": "#E2483D"
+    },
+    {
+      "name": "color.border.accent.red.subtle",
+      "exampleValue": "#FD9891"
+    },
+    {
+      "name": "color.border.accent.orange",
+      "exampleValue": "#E06C00"
+    },
+    {
+      "name": "color.border.accent.orange.subtle",
+      "exampleValue": "#FBC828"
+    },
+    {
+      "name": "color.border.accent.yellow",
+      "exampleValue": "#B38600"
+    },
+    {
+      "name": "color.border.accent.yellow.subtle",
+      "exampleValue": "#EED12B"
+    },
+    {
+      "name": "color.border.accent.green",
+      "exampleValue": "#22A06B"
+    },
+    {
+      "name": "color.border.accent.green.subtle",
+      "exampleValue": "#7EE2B8"
+    },
+    {
+      "name": "color.border.accent.teal",
+      "exampleValue": "#2898BD"
+    },
+    {
+      "name": "color.border.accent.teal.subtle",
+      "exampleValue": "#9DD9EE"
+    },
+    {
+      "name": "color.border.accent.blue",
+      "exampleValue": "#357DE8"
+    },
+    {
+      "name": "color.border.accent.blue.subtle",
+      "exampleValue": "#8FB8F6"
+    },
+    {
+      "name": "color.border.accent.purple",
+      "exampleValue": "#AF59E1"
+    },
+    {
+      "name": "color.border.accent.purple.subtle",
+      "exampleValue": "#D8A0F7"
+    },
+    {
+      "name": "color.border.accent.magenta",
+      "exampleValue": "#CD519D"
+    },
+    {
+      "name": "color.border.accent.magenta.subtle",
+      "exampleValue": "#F797D2"
+    },
+    {
+      "name": "color.border.accent.gray",
+      "exampleValue": "#7D818A"
+    },
+    {
+      "name": "color.border.accent.gray.subtle",
+      "exampleValue": "#B7B9BE"
+    },
+    {
+      "name": "color.border.code",
+      "exampleValue": "#0B120E24"
+    },
+    {
+      "name": "color.border.disabled",
+      "exampleValue": "#0515240F"
+    },
+    {
+      "name": "color.border.dropindicator",
+      "exampleValue": "#357DE8"
+    },
+    {
+      "name": "color.border.dropindicator.warning",
+      "exampleValue": "#E06C00"
+    },
+    {
+      "name": "color.border.focused",
+      "exampleValue": "#4688EC"
+    },
+    {
+      "name": "color.border.input",
+      "exampleValue": "#8C8F97"
+    },
+    {
+      "name": "color.border.input.search",
+      "exampleValue": "#0B120E24"
+    },
+    {
+      "name": "color.border.inverse",
+      "exampleValue": "#FFFFFF"
+    },
+    {
+      "name": "color.border.selected",
+      "exampleValue": "#1868DB"
+    },
+    {
+      "name": "color.border.brand",
+      "exampleValue": "#1868DB"
+    },
+    {
+      "name": "color.border.danger",
+      "exampleValue": "#E2483D"
+    },
+    {
+      "name": "color.border.danger.subtle",
+      "exampleValue": "#FD9891"
+    },
+    {
+      "name": "color.border.warning",
+      "exampleValue": "#E06C00"
+    },
+    {
+      "name": "color.border.warning.subtle",
+      "exampleValue": "#FBC828"
+    },
+    {
+      "name": "color.border.success",
+      "exampleValue": "#6A9A23"
+    },
+    {
+      "name": "color.border.success.subtle",
+      "exampleValue": "#B3DF72"
+    },
+    {
+      "name": "color.border.discovery",
+      "exampleValue": "#AF59E1"
+    },
+    {
+      "name": "color.border.discovery.subtle",
+      "exampleValue": "#D8A0F7"
+    },
+    {
+      "name": "color.border.information",
+      "exampleValue": "#357DE8"
+    },
+    {
+      "name": "color.border.information.subtle",
+      "exampleValue": "#8FB8F6"
+    },
+    {
+      "name": "color.border.bold",
+      "exampleValue": "#7D818A"
+    },
+    {
+      "name": "color.text",
+      "exampleValue": "#292A2E"
+    },
+    {
+      "name": "color.text.accent.lime",
+      "exampleValue": "#4C6B1F"
+    },
+    {
+      "name": "color.text.accent.lime.bolder",
+      "exampleValue": "#37471F"
+    },
+    {
+      "name": "color.text.accent.red",
+      "exampleValue": "#AE2E24"
+    },
+    {
+      "name": "color.text.accent.red.bolder",
+      "exampleValue": "#5D1F1A"
+    },
+    {
+      "name": "color.text.accent.orange",
+      "exampleValue": "#9E4C00"
+    },
+    {
+      "name": "color.text.accent.orange.bolder",
+      "exampleValue": "#693200"
+    },
+    {
+      "name": "color.text.accent.yellow",
+      "exampleValue": "#7F5F01"
+    },
+    {
+      "name": "color.text.accent.yellow.bolder",
+      "exampleValue": "#533F04"
+    },
+    {
+      "name": "color.text.accent.green",
+      "exampleValue": "#216E4E"
+    },
+    {
+      "name": "color.text.accent.green.bolder",
+      "exampleValue": "#164B35"
+    },
+    {
+      "name": "color.text.accent.teal",
+      "exampleValue": "#206A83"
+    },
+    {
+      "name": "color.text.accent.teal.bolder",
+      "exampleValue": "#164555"
+    },
+    {
+      "name": "color.text.accent.blue",
+      "exampleValue": "#1558BC"
+    },
+    {
+      "name": "color.text.accent.blue.bolder",
+      "exampleValue": "#123263"
+    },
+    {
+      "name": "color.text.accent.purple",
+      "exampleValue": "#803FA5"
+    },
+    {
+      "name": "color.text.accent.purple.bolder",
+      "exampleValue": "#48245D"
+    },
+    {
+      "name": "color.text.accent.magenta",
+      "exampleValue": "#943D73"
+    },
+    {
+      "name": "color.text.accent.magenta.bolder",
+      "exampleValue": "#50253F"
+    },
+    {
+      "name": "color.text.accent.gray",
+      "exampleValue": "#505258"
+    },
+    {
+      "name": "color.text.accent.gray.bolder",
+      "exampleValue": "#1E1F21"
+    },
+    {
+      "name": "color.text.code.accent.1",
+      "exampleValue": "#943D73"
+    },
+    {
+      "name": "color.text.code.accent.2",
+      "exampleValue": "#1558BC"
+    },
+    {
+      "name": "color.text.code.comments",
+      "exampleValue": "#505258"
+    },
+    {
+      "name": "color.text.code.default",
+      "exampleValue": "#505258"
+    },
+    {
+      "name": "color.text.code.functions",
+      "exampleValue": "#216E4E"
+    },
+    {
+      "name": "color.text.code.gutter",
+      "exampleValue": "#6B6E76"
+    },
+    {
+      "name": "color.text.code.keywords",
+      "exampleValue": "#AE2E24"
+    },
+    {
+      "name": "color.text.code.numbers",
+      "exampleValue": "#7F5F01"
+    },
+    {
+      "name": "color.text.code.operators",
+      "exampleValue": "#292A2E"
+    },
+    {
+      "name": "color.text.code.strings",
+      "exampleValue": "#4C6B1F"
+    },
+    {
+      "name": "color.text.code.tags",
+      "exampleValue": "#9E4C00"
+    },
+    {
+      "name": "color.text.disabled",
+      "exampleValue": "#080F214A"
+    },
+    {
+      "name": "color.text.inverse",
+      "exampleValue": "#FFFFFF"
+    },
+    {
+      "name": "color.text.selected",
+      "exampleValue": "#1868DB"
+    },
+    {
+      "name": "color.text.brand",
+      "exampleValue": "#1868DB"
+    },
+    {
+      "name": "color.text.danger",
+      "exampleValue": "#AE2E24"
+    },
+    {
+      "name": "color.text.danger.bolder",
+      "exampleValue": "#5D1F1A"
+    },
+    {
+      "name": "color.text.warning",
+      "exampleValue": "#9E4C00"
+    },
+    {
+      "name": "color.text.warning.inverse",
+      "exampleValue": "#292A2E"
+    },
+    {
+      "name": "color.text.warning.bolder",
+      "exampleValue": "#693200"
+    },
+    {
+      "name": "color.text.success",
+      "exampleValue": "#4C6B1F"
+    },
+    {
+      "name": "color.text.success.bolder",
+      "exampleValue": "#37471F"
+    },
+    {
+      "name": "color.text.discovery",
+      "exampleValue": "#803FA5"
+    },
+    {
+      "name": "color.text.discovery.bolder",
+      "exampleValue": "#48245D"
+    },
+    {
+      "name": "color.text.information",
+      "exampleValue": "#1558BC"
+    },
+    {
+      "name": "color.text.information.bolder",
+      "exampleValue": "#123263"
+    },
+    {
+      "name": "color.text.subtlest",
+      "exampleValue": "#6B6E76"
+    },
+    {
+      "name": "color.text.subtle",
+      "exampleValue": "#505258"
+    },
+    {
+      "name": "color.icon",
+      "exampleValue": "#292A2E"
+    },
+    {
+      "name": "color.icon.accent.lime",
+      "exampleValue": "#6A9A23"
+    },
+    {
+      "name": "color.icon.accent.red",
+      "exampleValue": "#C9372C"
+    },
+    {
+      "name": "color.icon.accent.orange",
+      "exampleValue": "#E06C00"
+    },
+    {
+      "name": "color.icon.accent.yellow",
+      "exampleValue": "#B38600"
+    },
+    {
+      "name": "color.icon.accent.green",
+      "exampleValue": "#22A06B"
+    },
+    {
+      "name": "color.icon.accent.teal",
+      "exampleValue": "#2898BD"
+    },
+    {
+      "name": "color.icon.accent.blue",
+      "exampleValue": "#357DE8"
+    },
+    {
+      "name": "color.icon.accent.purple",
+      "exampleValue": "#AF59E1"
+    },
+    {
+      "name": "color.icon.accent.magenta",
+      "exampleValue": "#CD519D"
+    },
+    {
+      "name": "color.icon.accent.gray",
+      "exampleValue": "#7D818A"
+    },
+    {
+      "name": "color.icon.disabled",
+      "exampleValue": "#080F214A"
+    },
+    {
+      "name": "color.icon.inverse",
+      "exampleValue": "#FFFFFF"
+    },
+    {
+      "name": "color.icon.selected",
+      "exampleValue": "#1868DB"
+    },
+    {
+      "name": "color.icon.brand",
+      "exampleValue": "#1868DB"
+    },
+    {
+      "name": "color.icon.danger",
+      "exampleValue": "#C9372C"
+    },
+    {
+      "name": "color.icon.warning",
+      "exampleValue": "#E06C00"
+    },
+    {
+      "name": "color.icon.warning.inverse",
+      "exampleValue": "#292A2E"
+    },
+    {
+      "name": "color.icon.success",
+      "exampleValue": "#6A9A23"
+    },
+    {
+      "name": "color.icon.discovery",
+      "exampleValue": "#AF59E1"
+    },
+    {
+      "name": "color.icon.information",
+      "exampleValue": "#357DE8"
+    },
+    {
+      "name": "color.icon.subtlest",
+      "exampleValue": "#6B6E76"
+    },
+    {
+      "name": "color.icon.subtle",
+      "exampleValue": "#505258"
+    },
+    {
+      "name": "color.link",
+      "exampleValue": "#1868DB"
+    },
+    {
+      "name": "color.link.pressed",
+      "exampleValue": "#1558BC"
+    },
+    {
+      "name": "color.link.visited",
+      "exampleValue": "#803FA5"
+    },
+    {
+      "name": "color.link.visited.pressed",
+      "exampleValue": "#48245D"
+    },
+    {
+      "name": "color.interaction.hovered",
+      "exampleValue": "#00000029"
+    },
+    {
+      "name": "color.interaction.pressed",
+      "exampleValue": "#00000052"
+    },
+    {
+      "name": "color.skeleton",
+      "exampleValue": "#0515240F"
+    },
+    {
+      "name": "color.skeleton.subtle",
+      "exampleValue": "#17171708"
+    },
+    {
+      "name": "color.blanket",
+      "exampleValue": "#050C1F75"
+    },
+    {
+      "name": "color.blanket.selected",
+      "exampleValue": "#388BFF14"
+    },
+    {
+      "name": "color.blanket.danger",
+      "exampleValue": "#EF5C4814"
+    },
+    {
+      "name": "color.chart.categorical.1",
+      "exampleValue": "#357DE8"
+    },
+    {
+      "name": "color.chart.categorical.1.hovered",
+      "exampleValue": "#1868DB"
+    },
+    {
+      "name": "color.chart.categorical.2",
+      "exampleValue": "#82B536"
+    },
+    {
+      "name": "color.chart.categorical.2.hovered",
+      "exampleValue": "#6A9A23"
+    },
+    {
+      "name": "color.chart.categorical.3",
+      "exampleValue": "#BF63F3"
+    },
+    {
+      "name": "color.chart.categorical.3.hovered",
+      "exampleValue": "#AF59E1"
+    },
+    {
+      "name": "color.chart.categorical.4",
+      "exampleValue": "#F68909"
+    },
+    {
+      "name": "color.chart.categorical.4.hovered",
+      "exampleValue": "#E06C00"
+    },
+    {
+      "name": "color.chart.categorical.5",
+      "exampleValue": "#1558BC"
+    },
+    {
+      "name": "color.chart.categorical.5.hovered",
+      "exampleValue": "#123263"
+    },
+    {
+      "name": "color.chart.categorical.6",
+      "exampleValue": "#964AC0"
+    },
+    {
+      "name": "color.chart.categorical.6.hovered",
+      "exampleValue": "#803FA5"
+    },
+    {
+      "name": "color.chart.categorical.7",
+      "exampleValue": "#42B2D7"
+    },
+    {
+      "name": "color.chart.categorical.7.hovered",
+      "exampleValue": "#2898BD"
+    },
+    {
+      "name": "color.chart.categorical.8",
+      "exampleValue": "#BD5B00"
+    },
+    {
+      "name": "color.chart.categorical.8.hovered",
+      "exampleValue": "#7A3B00"
+    },
+    {
+      "name": "color.chart.lime.bold",
+      "exampleValue": "#6A9A23"
+    },
+    {
+      "name": "color.chart.lime.bold.hovered",
+      "exampleValue": "#5B7F24"
+    },
+    {
+      "name": "color.chart.lime.bolder",
+      "exampleValue": "#5B7F24"
+    },
+    {
+      "name": "color.chart.lime.bolder.hovered",
+      "exampleValue": "#4C6B1F"
+    },
+    {
+      "name": "color.chart.lime.boldest",
+      "exampleValue": "#4C6B1F"
+    },
+    {
+      "name": "color.chart.lime.boldest.hovered",
+      "exampleValue": "#37471F"
+    },
+    {
+      "name": "color.chart.neutral",
+      "exampleValue": "#8C8F97"
+    },
+    {
+      "name": "color.chart.neutral.hovered",
+      "exampleValue": "#7D818A"
+    },
+    {
+      "name": "color.chart.red.bold",
+      "exampleValue": "#F15B50"
+    },
+    {
+      "name": "color.chart.red.bold.hovered",
+      "exampleValue": "#E2483D"
+    },
+    {
+      "name": "color.chart.red.bolder",
+      "exampleValue": "#E2483D"
+    },
+    {
+      "name": "color.chart.red.bolder.hovered",
+      "exampleValue": "#C9372C"
+    },
+    {
+      "name": "color.chart.red.boldest",
+      "exampleValue": "#AE2E24"
+    },
+    {
+      "name": "color.chart.red.boldest.hovered",
+      "exampleValue": "#5D1F1A"
+    },
+    {
+      "name": "color.chart.orange.bold",
+      "exampleValue": "#E06C00"
+    },
+    {
+      "name": "color.chart.orange.bold.hovered",
+      "exampleValue": "#BD5B00"
+    },
+    {
+      "name": "color.chart.orange.bolder",
+      "exampleValue": "#BD5B00"
+    },
+    {
+      "name": "color.chart.orange.bolder.hovered",
+      "exampleValue": "#9E4C00"
+    },
+    {
+      "name": "color.chart.orange.boldest",
+      "exampleValue": "#7A3B00"
+    },
+    {
+      "name": "color.chart.orange.boldest.hovered",
+      "exampleValue": "#693200"
+    },
+    {
+      "name": "color.chart.yellow.bold",
+      "exampleValue": "#B38600"
+    },
+    {
+      "name": "color.chart.yellow.bold.hovered",
+      "exampleValue": "#946F00"
+    },
+    {
+      "name": "color.chart.yellow.bolder",
+      "exampleValue": "#946F00"
+    },
+    {
+      "name": "color.chart.yellow.bolder.hovered",
+      "exampleValue": "#7F5F01"
+    },
+    {
+      "name": "color.chart.yellow.boldest",
+      "exampleValue": "#7F5F01"
+    },
+    {
+      "name": "color.chart.yellow.boldest.hovered",
+      "exampleValue": "#533F04"
+    },
+    {
+      "name": "color.chart.green.bold",
+      "exampleValue": "#22A06B"
+    },
+    {
+      "name": "color.chart.green.bold.hovered",
+      "exampleValue": "#1F845A"
+    },
+    {
+      "name": "color.chart.green.bolder",
+      "exampleValue": "#1F845A"
+    },
+    {
+      "name": "color.chart.green.bolder.hovered",
+      "exampleValue": "#216E4E"
+    },
+    {
+      "name": "color.chart.green.boldest",
+      "exampleValue": "#216E4E"
+    },
+    {
+      "name": "color.chart.green.boldest.hovered",
+      "exampleValue": "#164B35"
+    },
+    {
+      "name": "color.chart.teal.bold",
+      "exampleValue": "#2898BD"
+    },
+    {
+      "name": "color.chart.teal.bold.hovered",
+      "exampleValue": "#227D9B"
+    },
+    {
+      "name": "color.chart.teal.bolder",
+      "exampleValue": "#227D9B"
+    },
+    {
+      "name": "color.chart.teal.bolder.hovered",
+      "exampleValue": "#206A83"
+    },
+    {
+      "name": "color.chart.teal.boldest",
+      "exampleValue": "#206A83"
+    },
+    {
+      "name": "color.chart.teal.boldest.hovered",
+      "exampleValue": "#164555"
+    },
+    {
+      "name": "color.chart.blue.bold",
+      "exampleValue": "#4688EC"
+    },
+    {
+      "name": "color.chart.blue.bold.hovered",
+      "exampleValue": "#357DE8"
+    },
+    {
+      "name": "color.chart.blue.bolder",
+      "exampleValue": "#357DE8"
+    },
+    {
+      "name": "color.chart.blue.bolder.hovered",
+      "exampleValue": "#1868DB"
+    },
+    {
+      "name": "color.chart.blue.boldest",
+      "exampleValue": "#1558BC"
+    },
+    {
+      "name": "color.chart.blue.boldest.hovered",
+      "exampleValue": "#123263"
+    },
+    {
+      "name": "color.chart.purple.bold",
+      "exampleValue": "#BF63F3"
+    },
+    {
+      "name": "color.chart.purple.bold.hovered",
+      "exampleValue": "#AF59E1"
+    },
+    {
+      "name": "color.chart.purple.bolder",
+      "exampleValue": "#AF59E1"
+    },
+    {
+      "name": "color.chart.purple.bolder.hovered",
+      "exampleValue": "#964AC0"
+    },
+    {
+      "name": "color.chart.purple.boldest",
+      "exampleValue": "#803FA5"
+    },
+    {
+      "name": "color.chart.purple.boldest.hovered",
+      "exampleValue": "#48245D"
+    },
+    {
+      "name": "color.chart.magenta.bold",
+      "exampleValue": "#DA62AC"
+    },
+    {
+      "name": "color.chart.magenta.bold.hovered",
+      "exampleValue": "#CD519D"
+    },
+    {
+      "name": "color.chart.magenta.bolder",
+      "exampleValue": "#CD519D"
+    },
+    {
+      "name": "color.chart.magenta.bolder.hovered",
+      "exampleValue": "#AE4787"
+    },
+    {
+      "name": "color.chart.magenta.boldest",
+      "exampleValue": "#943D73"
+    },
+    {
+      "name": "color.chart.magenta.boldest.hovered",
+      "exampleValue": "#50253F"
+    },
+    {
+      "name": "color.chart.gray.bold",
+      "exampleValue": "#8C8F97"
+    },
+    {
+      "name": "color.chart.gray.bold.hovered",
+      "exampleValue": "#7D818A"
+    },
+    {
+      "name": "color.chart.gray.bolder",
+      "exampleValue": "#7D818A"
+    },
+    {
+      "name": "color.chart.gray.bolder.hovered",
+      "exampleValue": "#6B6E76"
+    },
+    {
+      "name": "color.chart.gray.boldest",
+      "exampleValue": "#505258"
+    },
+    {
+      "name": "color.chart.gray.boldest.hovered",
+      "exampleValue": "#3B3D42"
+    },
+    {
+      "name": "color.chart.brand",
+      "exampleValue": "#357DE8"
+    },
+    {
+      "name": "color.chart.brand.hovered",
+      "exampleValue": "#1868DB"
+    },
+    {
+      "name": "color.chart.danger",
+      "exampleValue": "#E2483D"
+    },
+    {
+      "name": "color.chart.danger.hovered",
+      "exampleValue": "#C9372C"
+    },
+    {
+      "name": "color.chart.danger.bold",
+      "exampleValue": "#872821"
+    },
+    {
+      "name": "color.chart.danger.bold.hovered",
+      "exampleValue": "#5D1F1A"
+    },
+    {
+      "name": "color.chart.warning",
+      "exampleValue": "#F68909"
+    },
+    {
+      "name": "color.chart.warning.hovered",
+      "exampleValue": "#E06C00"
+    },
+    {
+      "name": "color.chart.warning.bold",
+      "exampleValue": "#BD5B00"
+    },
+    {
+      "name": "color.chart.warning.bold.hovered",
+      "exampleValue": "#9E4C00"
+    },
+    {
+      "name": "color.chart.success",
+      "exampleValue": "#82B536"
+    },
+    {
+      "name": "color.chart.success.hovered",
+      "exampleValue": "#6A9A23"
+    },
+    {
+      "name": "color.chart.success.bold",
+      "exampleValue": "#5B7F24"
+    },
+    {
+      "name": "color.chart.success.bold.hovered",
+      "exampleValue": "#4C6B1F"
+    },
+    {
+      "name": "color.chart.discovery",
+      "exampleValue": "#BF63F3"
+    },
+    {
+      "name": "color.chart.discovery.hovered",
+      "exampleValue": "#AF59E1"
+    },
+    {
+      "name": "color.chart.discovery.bold",
+      "exampleValue": "#803FA5"
+    },
+    {
+      "name": "color.chart.discovery.bold.hovered",
+      "exampleValue": "#964AC0"
+    },
+    {
+      "name": "color.chart.information",
+      "exampleValue": "#357DE8"
+    },
+    {
+      "name": "color.chart.information.hovered",
+      "exampleValue": "#1868DB"
+    },
+    {
+      "name": "color.chart.information.bold",
+      "exampleValue": "#1558BC"
+    },
+    {
+      "name": "color.chart.information.bold.hovered",
+      "exampleValue": "#123263"
+    },
+    {
+      "name": "color.rovo.background.brand.bold",
+      "exampleValue": "#000000"
+    },
+    {
+      "name": "color.rovo.background.brand.bold.hovered",
+      "exampleValue": "#1E1F21"
+    },
+    {
+      "name": "color.rovo.background.brand.bold.pressed",
+      "exampleValue": "#292A2E"
+    },
+    {
+      "name": "color.rovo.border.lime",
+      "exampleValue": "#6A9A23"
+    },
+    {
+      "name": "color.rovo.border.saffron",
+      "exampleValue": "#FCA700"
+    },
+    {
+      "name": "color.rovo.border.blue",
+      "exampleValue": "#1868DB"
+    },
+    {
+      "name": "color.rovo.border.purple",
+      "exampleValue": "#AF59E1"
+    },
+    {
+      "name": "color.rovo.icon.lime",
+      "exampleValue": "#6A9A23"
+    },
+    {
+      "name": "color.rovo.icon.saffron",
+      "exampleValue": "#FCA700"
+    },
+    {
+      "name": "color.rovo.icon.blue",
+      "exampleValue": "#1868DB"
+    },
+    {
+      "name": "color.rovo.icon.purple",
+      "exampleValue": "#AF59E1"
+    },
+    {
+      "name": "elevation.surface",
+      "exampleValue": "#FFFFFF"
+    },
+    {
+      "name": "elevation.surface.hovered",
+      "exampleValue": "#F0F1F2"
+    },
+    {
+      "name": "elevation.surface.pressed",
+      "exampleValue": "#DDDEE1"
+    },
+    {
+      "name": "elevation.surface.container",
+      "exampleValue": "#17171708"
+    },
+    {
+      "name": "elevation.surface.container.hovered",
+      "exampleValue": "#0515240F"
+    },
+    {
+      "name": "elevation.surface.container.pressed",
+      "exampleValue": "#0B120E24"
+    },
+    {
+      "name": "elevation.surface.overlay",
+      "exampleValue": "#FFFFFF"
+    },
+    {
+      "name": "elevation.surface.overlay.hovered",
+      "exampleValue": "#F0F1F2"
+    },
+    {
+      "name": "elevation.surface.overlay.pressed",
+      "exampleValue": "#DDDEE1"
+    },
+    {
+      "name": "elevation.surface.raised",
+      "exampleValue": "#FFFFFF"
+    },
+    {
+      "name": "elevation.surface.raised.hovered",
+      "exampleValue": "#F0F1F2"
+    },
+    {
+      "name": "elevation.surface.raised.pressed",
+      "exampleValue": "#DDDEE1"
+    },
+    {
+      "name": "elevation.surface.sunken",
+      "exampleValue": "#F8F8F8"
+    },
+    {
+      "name": "elevation.rovo.surface.overlay",
+      "exampleValue": "#F8F8F8"
+    },
+    {
+      "name": "elevation.rovo.surface.overlay.hovered",
+      "exampleValue": "#F0F1F2"
+    },
+    {
+      "name": "elevation.rovo.surface.overlay.pressed",
+      "exampleValue": "#DDDEE1"
+    },
+    {
+      "name": "elevation.shadow.overflow",
+      "exampleValue": "0px 0px 8px #1E1F2129, 0px 0px 1px #1E1F211F"
+    },
+    {
+      "name": "elevation.shadow.overflow.perimeter",
+      "exampleValue": "#1E1F211f"
+    },
+    {
+      "name": "elevation.shadow.overflow.spread",
+      "exampleValue": "#1E1F2129"
+    },
+    {
+      "name": "elevation.shadow.overlay",
+      "exampleValue": "0px 8px 12px #1E1F2126, 0px 0px 1px #1E1F214F"
+    },
+    {
+      "name": "elevation.shadow.raised",
+      "exampleValue": "0px 1px 1px #1E1F2140, 0px 0px 1px #1E1F214F"
+    },
+    {
+      "name": "opacity.disabled"
+    },
+    {
+      "name": "opacity.loading"
+    },
+    {
+      "name": "utility.UNSAFE.transparent",
+      "exampleValue": "transparent"
+    },
+    {
+      "name": "utility.elevation.surface.current",
+      "exampleValue": "#FFFFFF"
+    },
+    {
+      "name": "space.0",
+      "exampleValue": "0rem"
+    },
+    {
+      "name": "space.025",
+      "exampleValue": "0.125rem"
+    },
+    {
+      "name": "space.050",
+      "exampleValue": "0.25rem"
+    },
+    {
+      "name": "space.075",
+      "exampleValue": "0.375rem"
+    },
+    {
+      "name": "space.100",
+      "exampleValue": "0.5rem"
+    },
+    {
+      "name": "space.150",
+      "exampleValue": "0.75rem"
+    },
+    {
+      "name": "space.200",
+      "exampleValue": "1rem"
+    },
+    {
+      "name": "space.250",
+      "exampleValue": "1.25rem"
+    },
+    {
+      "name": "space.300",
+      "exampleValue": "1.5rem"
+    },
+    {
+      "name": "space.400",
+      "exampleValue": "2rem"
+    },
+    {
+      "name": "space.500",
+      "exampleValue": "2.5rem"
+    },
+    {
+      "name": "space.600",
+      "exampleValue": "3rem"
+    },
+    {
+      "name": "space.800",
+      "exampleValue": "4rem"
+    },
+    {
+      "name": "space.1000",
+      "exampleValue": "5rem"
+    },
+    {
+      "name": "space.negative.025",
+      "exampleValue": "-0.125rem"
+    },
+    {
+      "name": "space.negative.050",
+      "exampleValue": "-0.25rem"
+    },
+    {
+      "name": "space.negative.075",
+      "exampleValue": "-0.375rem"
+    },
+    {
+      "name": "space.negative.100",
+      "exampleValue": "-0.5rem"
+    },
+    {
+      "name": "space.negative.150",
+      "exampleValue": "-0.75rem"
+    },
+    {
+      "name": "space.negative.200",
+      "exampleValue": "-1rem"
+    },
+    {
+      "name": "space.negative.250",
+      "exampleValue": "-1.25rem"
+    },
+    {
+      "name": "space.negative.300",
+      "exampleValue": "-1.5rem"
+    },
+    {
+      "name": "space.negative.400",
+      "exampleValue": "-2rem"
+    },
+    {
+      "name": "font.heading.xxlarge",
+      "exampleValue": "normal 653 2rem/2.25rem \"Atlassian Sans\", ui-sans-serif, -apple-system, BlinkMa…"
+    },
+    {
+      "name": "font.heading.xlarge",
+      "exampleValue": "normal 653 1.75rem/2rem \"Atlassian Sans\", ui-sans-serif, -apple-system, BlinkMa…"
+    },
+    {
+      "name": "font.heading.large",
+      "exampleValue": "normal 653 1.5rem/1.75rem \"Atlassian Sans\", ui-sans-serif, -apple-system, Blink…"
+    },
+    {
+      "name": "font.heading.medium",
+      "exampleValue": "normal 653 1.25rem/1.5rem \"Atlassian Sans\", ui-sans-serif, -apple-system, Blink…"
+    },
+    {
+      "name": "font.heading.small",
+      "exampleValue": "normal 653 1rem/1.25rem \"Atlassian Sans\", ui-sans-serif, -apple-system, BlinkMa…"
+    },
+    {
+      "name": "font.heading.xsmall",
+      "exampleValue": "normal 653 0.875rem/1.25rem \"Atlassian Sans\", ui-sans-serif, -apple-system, Bli…"
+    },
+    {
+      "name": "font.heading.xxsmall",
+      "exampleValue": "normal 653 0.75rem/1rem \"Atlassian Sans\", ui-sans-serif, -apple-system, BlinkMa…"
+    },
+    {
+      "name": "font.body.large",
+      "exampleValue": "normal 400 1rem/1.5rem \"Atlassian Sans\", ui-sans-serif, -apple-system, BlinkMac…"
+    },
+    {
+      "name": "font.body",
+      "exampleValue": "normal 400 0.875rem/1.25rem \"Atlassian Sans\", ui-sans-serif, -apple-system, Bli…"
+    },
+    {
+      "name": "font.body.small",
+      "exampleValue": "normal 400 0.75rem/1rem \"Atlassian Sans\", ui-sans-serif, -apple-system, BlinkMa…"
+    },
+    {
+      "name": "font.metric.large",
+      "exampleValue": "normal 653 1.75rem/2rem \"Atlassian Sans\", ui-sans-serif, -apple-system, BlinkMa…"
+    },
+    {
+      "name": "font.metric.medium",
+      "exampleValue": "normal 653 1.5rem/1.75rem \"Atlassian Sans\", ui-sans-serif, -apple-system, Blink…"
+    },
+    {
+      "name": "font.metric.small",
+      "exampleValue": "normal 653 1rem/1.25rem \"Atlassian Sans\", ui-sans-serif, -apple-system, BlinkMa…"
+    },
+    {
+      "name": "font.code",
+      "exampleValue": "normal 400 0.875em/1 \"Atlassian Mono\", ui-monospace, Menlo, \"Segoe UI Mono\", \"U…"
+    },
+    {
+      "name": "font.weight.regular",
+      "exampleValue": "400"
+    },
+    {
+      "name": "font.weight.medium",
+      "exampleValue": "500"
+    },
+    {
+      "name": "font.weight.semibold",
+      "exampleValue": "600"
+    },
+    {
+      "name": "font.weight.bold",
+      "exampleValue": "653"
+    },
+    {
+      "name": "font.family.heading",
+      "exampleValue": "\"Atlassian Sans\", ui-sans-serif, -apple-system, BlinkMacSystemFont, \"Segoe UI\",…"
+    },
+    {
+      "name": "font.family.body",
+      "exampleValue": "\"Atlassian Sans\", ui-sans-serif, -apple-system, BlinkMacSystemFont, \"Segoe UI\",…"
+    },
+    {
+      "name": "font.family.code",
+      "exampleValue": "\"Atlassian Mono\", ui-monospace, Menlo, \"Segoe UI Mono\", \"Ubuntu Mono\", monospace"
+    },
+    {
+      "name": "font.family.brand.heading",
+      "exampleValue": "\"Charlie Display\", ui-sans-serif, -apple-system, BlinkMacSystemFont, \"Segoe UI\"…"
+    },
+    {
+      "name": "font.family.brand.body",
+      "exampleValue": "\"Charlie Text\", ui-sans-serif, -apple-system, BlinkMacSystemFont, \"Segoe UI\", U…"
+    },
+    {
+      "name": "radius.xsmall",
+      "exampleValue": "0.125rem"
+    },
+    {
+      "name": "radius.small",
+      "exampleValue": "0.25rem"
+    },
+    {
+      "name": "radius.medium",
+      "exampleValue": "0.375rem"
+    },
+    {
+      "name": "radius.large",
+      "exampleValue": "0.5rem"
+    },
+    {
+      "name": "radius.xlarge",
+      "exampleValue": "0.75rem"
+    },
+    {
+      "name": "radius.xxlarge",
+      "exampleValue": "1rem"
+    },
+    {
+      "name": "radius.full",
+      "exampleValue": "624.9375rem"
+    },
+    {
+      "name": "radius.tile",
+      "exampleValue": "25%"
+    },
+    {
+      "name": "border.width",
+      "exampleValue": "0.0625rem"
+    },
+    {
+      "name": "border.width.selected",
+      "exampleValue": "0.125rem"
+    },
+    {
+      "name": "border.width.focused",
+      "exampleValue": "0.125rem"
+    }
+  ],
+  "meta": {
+    "all": true,
+    "count": 613
+  }
+}

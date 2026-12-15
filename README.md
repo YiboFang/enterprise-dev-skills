@@ -1,40 +1,38 @@
-# enterprise-antd-ui
+# enterprise-dev-skills
 
-面向企业系统和单文件 HTML 报告的 Codex 技能。国内项目默认使用 Ant Design，明确指定海外客户、国际版或 Atlassian 时切换到 Atlassian Design System。英文界面本身不会切换设计体系。
+两套独立的 Codex 技能，分别负责企业前端与 HTML 报告、后端设计与研发交付。可以一起安装。每个任务只读取相关规范，安装器保留现有的全局指令和业务项目。
 
-[下载最新发行版](https://github.com/YiboFang/enterprise-antd-ui/releases/latest) · [安装与升级](skills/enterprise-antd-ui/INSTALL.md) · [English guide](skills/enterprise-antd-ui/references/en.md) · [维护与发布](CONTRIBUTING.md)
+[下载最新版本](https://github.com/YiboFang/enterprise-dev-skills/releases/latest) · [安装和升级](distribution/INSTALL.md) · [前端英文指南](skills/enterprise-antd-ui/references/en.md) · [维护和发布](CONTRIBUTING.md)
 
-## 在新设备安装
+## 选一个安装包
 
-仓库为私有。受邀成员登录 GitHub 后，在 Releases 下载 `enterprise-antd-ui.zip` 和 `SHA256SUMS`。GitHub 自动生成的 Source code 包含整个维护工程，日常安装用前者。
+受邀成员登录 GitHub，打开上方的最新版本，在 Assets 下载一个 ZIP 和 `SHA256SUMS`。在 macOS 运行 `shasum -a 256 文件名.zip`，Linux 使用 `sha256sum 文件名.zip`，核对对应行的摘要后解压。进入解压出的目录运行下表命令。
 
-准备 Node.js 24 LTS 和 npm。在 macOS 下载目录中执行下列命令，Linux 可用 `sha256sum -c SHA256SUMS`。
+| 需要的能力 | 下载文件 | 安装命令 |
+| --- | --- | --- |
+| 前端和后端都要 | [enterprise-dev-skills.zip](https://github.com/YiboFang/enterprise-dev-skills/releases/latest/download/enterprise-dev-skills.zip) | `python3 install.py` |
+| 只做页面、组件、原型或 HTML 报告 | [enterprise-antd-ui.zip](https://github.com/YiboFang/enterprise-dev-skills/releases/latest/download/enterprise-antd-ui.zip) | `node scripts/install.mjs` |
+| 只要后端规范和研发流程 | [enterprise-dev-flow.zip](https://github.com/YiboFang/enterprise-dev-skills/releases/latest/download/enterprise-dev-flow.zip) | `python3 install.py` |
 
-```sh
-shasum -a 256 -c SHA256SUMS
-unzip enterprise-antd-ui.zip
-cd enterprise-antd-ui
-node scripts/audit.mjs
-node scripts/install.mjs
-```
+后端需要 Python 3.9 或更高版本。前端建议使用 Node.js 24 LTS 和 npm。组合安装需要两者。已有同名技能时，在对应命令后加 `--replace` 备份后升级。安装后新开 Codex 会话。其他设备可独立选择版本。
 
-已安装旧版时，最后一条改为 `node scripts/install.mjs --replace`。安装器会备份原技能，保留全局指令和其他技能。安装完成后新开一个 Codex 会话。仅使用 ChatGPT 网页端时，可复制[网页端自定义指令](web/ChatGPT-web.txt)，网页端不能直接调用本机 CLI。
+## 按任务选择
 
-## 任务示例
-
-| 需求 | 预期行为 |
+| 任务 | 默认做法 |
 | --- | --- |
-| 为运营人员制作英文订单查询页 | 使用 Ant Design 的查询表格模式，按英文语言环境排版 |
-| 为海外客户设计审批工作台 | 使用 Atlassian 的导航和响应式网格 |
-| 生成一份可编辑的 HTML 分析报告 | 默认阅读，点击编辑后才允许写回原件。检测到冲突时保留草稿 |
-| 只修改已有页面中的数字 | 沿用项目风格，跳过设计 CLI |
+| 做一页英文订单查询表 | [前端技能](skills/enterprise-antd-ui/SKILL.md)沿用项目主题。新项目默认使用 Ant Design 官方布局和组件 |
+| 明确为海外客户做审批工作台 | 使用 Atlassian Design System 的导航与响应式网格 |
+| 写一份可编辑的 HTML 报告 | 默认阅读，进入编辑模式后可保存到原件。冲突时保留草稿 |
+| 调整已有网页中的数字 | 保留原有布局，跳过设计 CLI |
+| 设计涉及权限或资金的接口 | [研发技能](skills/enterprise-dev-flow/SKILL.md)按需检查[模块边界、接口、权限、幂等、审计和恢复](skills/enterprise-dev-flow/references/backend.md) |
+| 实现跨模块业务功能 | 复用需求和测试，按需用[一份记录](distribution/EXAMPLE.md)跟踪验收。涉及页面时再读前端规范 |
+| 需要正式规格和协作流程 | 按[正式项目指引](skills/enterprise-dev-flow/references/formal.md)在目标项目启用 Spec Kit。全局安装不会展开这套模板 |
+| 写普通文稿、分析资料或读取网页 | 两套技能都跳过 |
 
-设计任务首次按需核对所选 CLI 的 npm 最新版。受限环境可选择锁定版本或完全禁用外部设计工具，详见[版本与审计](skills/enterprise-antd-ui/references/runtime.md)。独立报告的原件授权、指定路径编辑与冲突处理见[编辑说明](skills/enterprise-antd-ui/references/editing.md)。
+前端只在实际设计任务首次核对所选 CLI。详见[版本与审计](skills/enterprise-antd-ui/references/runtime.md)和[报告编辑](skills/enterprise-antd-ui/references/editing.md)。ChatGPT 网页端可复制[研发与前端指令](web/ChatGPT-dev-web.txt)或[仅前端指令](web/ChatGPT-web.txt)，二选一。网页端无法通过文字指令访问本机 CLI。
 
-## 项目结构
+## 修改和分享
 
-- [技能源码](skills/enterprise-antd-ui/)包含技能入口、按需加载的设计规范、脚本与内联资源。
-- [维护测试](maintenance/test/)包含离线样本和回归测试，安装包不携带这些内容。
-- [发布工具](tools/)负责文件清单、打包和试装。正式版本用 `vX.Y.Z` 标签标记，日常提交只更新源码。
+在 [skills](skills/) 下分别维护两套源码。[发布清单](suite.json)记录套件版本和文件摘要。前端保留自己的版本号。日常提交更新源码，正式版本通过标签发布三份安装包和校验文件。[维护测试](maintenance/test/)和[构建工具](tools/)留在仓库内。
 
-使用和分发范围见[权利声明](skills/enterprise-antd-ui/LICENSE)及[第三方资料说明](THIRD_PARTY.md)。
+本仓库为私有。仅向有权限的成员分享。使用范围和第三方署名见[前端权利声明](skills/enterprise-antd-ui/LICENSE)和[第三方资料说明](THIRD_PARTY.md)。

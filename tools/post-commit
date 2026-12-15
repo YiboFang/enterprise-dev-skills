@@ -1,15 +1,15 @@
 #!/bin/sh
-# enterprise-antd-ui: sync main
+# enterprise-dev-skills: sync main
 set -eu
 [ "$(git config --local --bool --get enterpriseui.sync || echo false)" = true ] || exit 0
 [ "$(git symbolic-ref --quiet --short HEAD || true)" = main ] || exit 0
-[ "$(git remote get-url --push --all origin)" = "https://github.com/YiboFang/enterprise-antd-ui.git" ] || {
+[ "$(git remote get-url --push --all origin)" = "https://github.com/YiboFang/enterprise-dev-skills.git" ] || {
   echo 'Auto-push skipped. Check the origin URL.' >&2
   exit 1
 }
 PATH="$(git config --local --get enterpriseui.ghdir):$PATH"
 export PATH
-if ! identity="$(gh api --hostname github.com repos/YiboFang/enterprise-antd-ui --jq '[.id,.owner.id,.visibility,.permissions.push] | map(tostring) | join("/")')"; then
+if ! identity="$(gh api --hostname github.com repos/YiboFang/enterprise-dev-skills --jq '[.id,.owner.id,.visibility,.permissions.push] | map(tostring) | join("/")')"; then
   echo 'Local commit saved. Unable to verify GitHub access. Reconnect and rerun sh tools/post-commit.' >&2
   exit 1
 fi

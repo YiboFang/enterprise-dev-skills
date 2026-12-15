@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check, refresh or package the enterprise-antd-ui skill, using the Python standard library."""
+"""Check, refresh or package the enterprise-dev-skills suite, using the Python standard library."""
 import argparse
 import datetime as dt
 import hashlib
@@ -16,6 +16,13 @@ NAME = 'enterprise-antd-ui'
 SKILL = ROOT / 'skills' / NAME
 META = SKILL / 'release.json'
 WEB = ROOT / 'web/ChatGPT-web.txt'
+FLOW = 'enterprise-dev-flow'
+SUITE = 'enterprise-dev-skills'
+SUITE_META = ROOT / 'suite.json'
+COMBINED = ROOT / 'web/ChatGPT-dev-web.txt'
+DISTRIBUTION = ROOT / 'distribution'
+EXTRAS = ('install.py', 'INSTALL.md', 'EXAMPLE.md', 'HANDOFF.md', 'LICENSE-Spec-Kit.txt')
+OUT = ROOT / 'dist'
 SEMVER = r'(?:0|[1-9]\d*)\.(?:0|[1-9]\d*)\.(?:0|[1-9]\d*)'
 VALID = re.compile(r'(?:SKILL\.md|INSTALL\.md|LICENSE|agents/openai\.yaml|'
                    r'references/[\w-]+\.md|scripts/[\w-]+\.mjs|assets/[\w-]+\.(?:js|css))')
@@ -58,10 +65,14 @@ def collect():
     return files
 
 
-def prepare(meta, files, version):
-    old = meta['version']
+def validate_version(old, version):
     require(re.fullmatch(SEMVER, version), 'Expected X.Y.Z')
     require(tuple(map(int, version.split('.'))) > tuple(map(int, old.split('.'))), 'Increase the release version')
+
+
+def prepare_ui(meta, files, version):
+    old = meta['version']
+    validate_version(old, version)
     today = dt.date.today().isoformat()
     data = {k: files[k].decode() for k in ['SKILL.md', 'INSTALL.md', 'LICENSE']}
     before = 'version: "' + old + '"'
@@ -77,61 +88,122 @@ def prepare(meta, files, version):
     manifest = ROOT / 'maintenance/package.json'
     write(manifest, manifest.read_text(encoding='utf-8').replace('"version":"' + old + '"',
           '"version":"' + version + '"', 1).encode())
-    meta.update(version=version, released=today, repository='https://github.com/YiboFang/enterprise-antd-ui',
+    meta.update(version=version, released=today, repository='https://github.com/YiboFang/enterprise-dev-skills',
                 source='Private GitHub repository, source included')
+
+
+def as_json(data):
+    return (json.dumps(data, ensure_ascii=False, indent=2) + '\n').encode()
+
+
+def archive(name, folder, date, files):
+    destination = OUT / (name + '.zip')
+    with tempfile.TemporaryDirectory(dir=OUT) as tmp:
+        target = Path(tmp) / destination.name
+        with zipfile.ZipFile(target, 'w') as z:
+            for key, buf in sorted(files.items()):
+                item = zipfile.ZipInfo(folder + '/' + key, (date.year, date.month, date.day, 0, 0, 0))
+                item.create_system = 3
+                item.external_attr = (stat.S_IFREG | (0o755 if key.endswith(('.mjs', '.py')) else 0o644)) << 16
+                z.writestr(item, buf, compress_type=zipfile.ZIP_DEFLATED, compresslevel=9)
+        with zipfile.ZipFile(target) as z:
+            require(not z.testzip() and len(z.namelist()) == len(files)
+                    and all(z.read(folder + '/' + k) == v for k, v in files.items()), 'Archive failed round trip')
+        os.replace(target, destination)
+    result = digest(destination.read_bytes()) + '  ' + destination.name
+    print(result)
+    return result + '\n'
+
+
+def flow_files():
+    # Use the same explicit allowlist as the installer, without executing it while packaging.
+    import ast
+    tree = ast.parse((DISTRIBUTION / 'install.py').read_text(encoding='utf-8'))
+    names = next(ast.literal_eval(s.value) for s in tree.body if isinstance(s, ast.Assign)
+                 and isinstance(s.targets[0], ast.Name) and s.targets[0].id == 'FILES')
+    folder = ROOT / 'skills' / FLOW
+    actual = set()
+    for p in folder.rglob('*'):
+        require(not p.is_symlink(), 'Unexpected workflow symlink')
+        if p.is_file() and p.name != '.DS_Store':
+            actual.add(p.relative_to(folder).as_posix())
+    require(actual == set(names) and not folder.is_symlink(), 'Check installer file list against workflow sources')
+    return {name: (folder / name).read_bytes() for name in sorted(actual)}
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('action', choices=['check', 'refresh', 'prepare', 'build'])
-    parser.add_argument('--version', help='New release version, only for prepare')
-    parser.add_argument('--tag', help='Require a matching vX.Y.Z tag')
+    parser.add_argument('--version', help='New suite version, only for prepare')
+    parser.add_argument('--ui-version', help='Also increase the frontend version during prepare')
+    parser.add_argument('--tag', help='Require a matching suite tag vX.Y.Z')
     args = parser.parse_args()
-    require((args.action == 'prepare') == bool(args.version), 'Use prepare --version X.Y.Z')
-    files = collect()
+    require((args.action == 'prepare') == bool(args.version) and (not args.ui_version or args.version),
+            'Use prepare --version X.Y.Z [--ui-version X.Y.Z]')
+    suite = json.loads(SUITE_META.read_bytes())
     meta = json.loads(META.read_bytes())
-    require(meta['name'] == NAME and meta['private'] is True and re.fullmatch(SEMVER, meta['version']),
-            'Invalid release header')
-    if args.action == 'prepare':
-        prepare(meta, files, args.version)
+    for manifest, name in ((suite, SUITE), (meta, NAME)):
+        require(manifest['name'] == name and manifest['private'] is True
+                and re.fullmatch(SEMVER, manifest['version']), 'Invalid release header')
+    if args.version:
+        validate_version(suite['version'], args.version)
+        suite.update(version=args.version, released=dt.date.today().isoformat())
+    require(not args.tag or args.tag == 'v' + suite['version'], 'Tag does not match suite.json')
+
+    files = collect()
+    extras = {}
+    for key in EXTRAS:
+        path = DISTRIBUTION / key
+        require(path.resolve() == path and path.is_file(), 'Check distribution file: ' + key)
+        extras[key] = path.read_bytes()
+    flow = flow_files()
+    for prompt in (WEB, COMBINED):
+        require(not prompt.is_symlink() and 0 < len(prompt.read_text(encoding='utf-8')) <= 1500,
+                'Web prompt must fit 1500 characters')
+    combined = COMBINED.read_text(encoding='utf-8')
+    rules = WEB.read_text(encoding='utf-8').split('\n\n', 1)[1]
+    require(combined.endswith(rules), 'Shared web rules differ between prompts')
+    with zipfile.ZipFile(ROOT / 'skills' / FLOW / 'assets/spec-kit-1.5.0.zip') as kit:
+        require(kit.read('.specify/LICENSE') == extras['LICENSE-Spec-Kit.txt'], 'Missing Spec Kit attribution')
+    if args.ui_version:
+        prepare_ui(meta, files, args.ui_version)
     version = meta['version']
-    require(not args.tag or args.tag == 'v' + version, 'Tag does not match release.json')
     require('version: "' + version + '"' in files['SKILL.md'].decode().split('---')[1],
             'SKILL.md and release.json versions differ')
     require(json.loads((ROOT / 'maintenance/package.json').read_bytes())['version'] == version,
             'Test package version differs')
-    require(0 < len(WEB.read_text(encoding='utf-8')) <= 1500, 'Web prompt must fit 1500 characters')
     correct = {k: digest(v) for k, v in files.items()}
     if args.action in ('refresh', 'prepare'):
         meta['files'] = correct
-        write(META, (json.dumps(meta, ensure_ascii=False, indent=2) + '\n').encode())
-    require(correct == meta['files'], 'Manifest differs. Inspect git diff before running refresh.')
-    date = dt.date.fromisoformat(meta['released'])
-    print(NAME, version, len(files), 'files verified')
+        write(META, as_json(meta))
+    require(correct == meta['files'], 'Frontend manifest differs. Review changes before running refresh.')
+    files.update({'release.json': META.read_bytes(), 'ChatGPT-web.txt': WEB.read_bytes()})
+
+    sources = {f'skills/{FLOW}/{k}': digest(v) for k, v in flow.items()}
+    sources.update({f'distribution/{k}': digest(v) for k, v in extras.items()})
+    for p in (META, WEB, COMBINED):
+        sources[p.relative_to(ROOT).as_posix()] = digest(p.read_bytes())
+    if args.action in ('refresh', 'prepare'):
+        suite.update(ui_version=version, files=dict(sorted(sources.items())))
+        write(SUITE_META, as_json(suite))
+    require(suite['ui_version'] == version and sources == suite['files'],
+            'Suite manifest differs. Review changes before running refresh.')
+    date = dt.date.fromisoformat(suite['released'])
+    print(SUITE, suite['version'], '|', NAME, version, '|', FLOW, len(flow), 'files verified')
     if args.action != 'build':
         return
-
-    files['release.json'] = META.read_bytes()
-    files['ChatGPT-web.txt'] = WEB.read_bytes()
-    out = ROOT / 'dist'
-    require(not out.is_symlink(), 'Unexpected output symlink')
-    out.mkdir(exist_ok=True)
-    destination = out / (NAME + '.zip')
-    with tempfile.TemporaryDirectory(dir=out) as tmp:
-        archive = Path(tmp) / destination.name
-        with zipfile.ZipFile(archive, 'w') as z:
-            for key, buf in sorted(files.items()):
-                item = zipfile.ZipInfo(NAME + '/' + key, (date.year, date.month, date.day, 0, 0, 0))
-                item.create_system = 3
-                item.external_attr = (stat.S_IFREG | (0o755 if key.endswith('.mjs') else 0o644)) << 16
-                z.writestr(item, buf, compress_type=zipfile.ZIP_DEFLATED, compresslevel=9)
-        with zipfile.ZipFile(archive) as z:
-            require(not z.testzip() and len(z.namelist()) == len(files)
-                    and all(z.read(NAME + '/' + k) == v for k, v in files.items()), 'Archive failed round trip')
-        os.replace(archive, destination)
-    sha = digest(destination.read_bytes())
-    write(out / 'SHA256SUMS', (sha + '  ' + destination.name + '\n').encode())
-    print(sha, destination.name)
+    require(not OUT.is_symlink(), 'Unexpected output symlink')
+    OUT.mkdir(exist_ok=True)
+    sums = archive(NAME, NAME, dt.date.fromisoformat(meta['released']), files)
+    bundle = {**extras, **{f'{FLOW}/{key}': buf for key, buf in flow.items()}}
+    info = {'version': suite['version'], FLOW: {k: digest(v) for k, v in flow.items()}}
+    bundle['bundle.json'] = as_json(info)
+    sums += archive(FLOW, FLOW + '-bundle', date, bundle)
+    bundle.update({f'{NAME}/{key}': buf for key, buf in files.items()})
+    bundle['bundle.json'] = as_json({**info, NAME: digest(files['release.json'])})
+    bundle['ChatGPT-web.txt'] = COMBINED.read_bytes()
+    sums += archive(SUITE, SUITE, date, bundle)
+    write(OUT / 'SHA256SUMS', sums.encode())
 
 
 if __name__ == '__main__':

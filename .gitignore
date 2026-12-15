@@ -4,6 +4,7 @@ Thumbs.db
 *.log
 *.tmp
 *.zip
+!skills/enterprise-dev-flow/assets/spec-kit-1.5.0.zip
 *.html
 *.htm
 *.env

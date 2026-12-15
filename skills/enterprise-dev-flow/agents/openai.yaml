@@ -1,0 +1,4 @@
+interface:
+  display_name: "企业研发流程"
+  short_description: "为复杂软件功能的工程设计、开发与代码评审核对需求和验收依据"
+  default_prompt: "用 $enterprise-dev-flow 按项目现状推进本次业务功能，核对关键需求和验收证据。"

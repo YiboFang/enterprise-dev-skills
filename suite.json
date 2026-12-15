@@ -1,0 +1,27 @@
+{
+  "name": "enterprise-dev-skills",
+  "version": "1.2.0",
+  "released": "2026-12-15",
+  "private": true,
+  "repository": "https://github.com/YiboFang/enterprise-dev-skills",
+  "ui_version": "1.1.0",
+  "files": {
+    "distribution/EXAMPLE.md": "ac41d25ebd6a9edb129aeca2bcbb1a0981813ba035609be74ebc5b08ae4716c0",
+    "distribution/HANDOFF.md": "822be14fb038ac78d02c7a14f45329d15be9dfc463579a3d4e770602842f36b5",
+    "distribution/INSTALL.md": "9e21de5552adcc69da8279152a556b1cab859d1da8e73b02948e115093e362c6",
+    "distribution/LICENSE-Spec-Kit.txt": "2510b446bc1f0cf9702453075d20cd88631e20e5642658edb7325d9c1eb534f7",
+    "distribution/install.py": "3617bd6f65eba84f33e08406102bd7acc596d33a6cfcdd9b8a06e51a35c107d7",
+    "skills/enterprise-antd-ui/release.json": "34119b635a8c0d8a88ffeb8f40bddc5e24c3e90ca371d3d4ea568145387debc3",
+    "skills/enterprise-dev-flow/SKILL.md": "7dfcb07b3c1b14cc5a3e713b996bba6bc57d01b2f41040296bf37bedebffaf04",
+    "skills/enterprise-dev-flow/agents/openai.yaml": "7fcb0131a4b35872ad5354e646f8d244baf0ed019bfef6dc389ead32a68a8e7f",
+    "skills/enterprise-dev-flow/assets/feature.md": "27ed2cbd3d6818427172ff7168be5adc0fcfab5e914f827a4c2c49ef25efda78",
+    "skills/enterprise-dev-flow/assets/spec-kit-1.5.0.zip": "84fbfe52a5bc97d584ce25b34610897326ec3638eb832cde086a1ca3a3de7896",
+    "skills/enterprise-dev-flow/references/backend.md": "4f7324b595959bef9a06e1236fc1b67a961be6588d5409066317b81e5c73b9ec",
+    "skills/enterprise-dev-flow/references/feature.md": "5e910e20730856b6d55b53386d4905bedaf608ffde3b5120fe1396e29dbba46b",
+    "skills/enterprise-dev-flow/references/formal.md": "a16285895191b3e6a41b7969f3f5382fccd2bc2a56fa59648f19f13bed1ddaa2",
+    "skills/enterprise-dev-flow/scripts/feature.py": "3c805f0165393a9f7d61933bd867c980b34584cbd9bd084456884eb88a597d50",
+    "skills/enterprise-dev-flow/scripts/kit.py": "a0739e7e1df249f060326357bbb7d4e2181257a1393a991542c9cd56077a01ce",
+    "web/ChatGPT-dev-web.txt": "7a52a3850ac7d79370e6e7aff67093d495ab1b326577e544cd4a23adbfb7bff3",
+    "web/ChatGPT-web.txt": "9b41e3f881446dd519698692f1ea928ab5385f2d08729a51fd2d3c45776e31f4"
+  }
+}

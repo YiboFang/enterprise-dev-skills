@@ -1,6 +1,10 @@
 # 第三方资料与测试样本
 
-原创部分的授权状态及 unslop 改编署名见[技能权利声明](skills/enterprise-antd-ui/LICENSE)。GitHub 仓库访问权限与对外分发许可分别管理。
+前端原创部分的授权状态及 unslop 改编署名见[技能权利声明](skills/enterprise-antd-ui/LICENSE)。GitHub 仓库访问权限与对外分发许可分别管理。
+
+## GitHub Spec Kit
+
+[研发技能](skills/enterprise-dev-flow/)包含 [GitHub Spec Kit v1.5.0](https://github.com/github/spec-kit/tree/v1.5.0) 由官方工具生成的 Codex 核心模板，使用 Python 脚本模式。保留[MIT 许可证](distribution/LICENSE-Spec-Kit.txt)及模板内的原件。校验摘要见[套件清单](suite.json)，仅在明确初始化目标项目时展开。第三方许可只适用于相应材料。
 
 ## 运行时工具
 
